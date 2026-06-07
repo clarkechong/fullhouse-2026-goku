@@ -1,0 +1,105 @@
+Match: bots vs gen_lower_03, gen_median_01, gen_upper_04, gen_upper_07, gen_upper_05
+Hands: 2 | Seed: 1
+Starting stacks: 10000
+
+============================================================
+HAND #1
+------------------------------------------------------------
+  [   D]  bots                  cards: Jh 3d     stack: 10000 <<<
+  [  SB]  gen_lower_03          cards: 3h Qh     stack: 10000
+  [  BB]  gen_median_01         cards: Qs 5h     stack: 10000
+  [  MP]  gen_upper_04          cards: Kd As     stack: 10000
+  [  MP]  gen_upper_07          cards: 6d 9d     stack: 10000
+  [  CO]  gen_upper_05          cards: 6c Td     stack: 10000
+
+  --- preflop ---
+  >> leading: gen_upper_04 (High Card)
+  gen_lower_03          small blind     50
+  gen_median_01         big blind       100
+  gen_upper_04          raise           to 229
+  gen_upper_07          fold          
+  gen_upper_05          fold          
+  bots                  fold          
+  gen_lower_03          fold          
+  gen_median_01         fold          
+
+  >> UNCONTESTED
+     gen_upper_04 wins 379 (main pot)
+
+  (if played to river: [ 7d 8s 8h Jd 2d ])
+     gen_upper_07          6d 9d     Flush ** would win
+     bots                  Jh 3d     Two Pair <<<
+     gen_upper_04          Kd As     Pair
+     gen_lower_03          3h Qh     Pair
+     gen_median_01         Qs 5h     Pair
+     gen_upper_05          6c Td     Pair
+
+  Stacks after hand:
+    bots                    10000  (+0) <<<
+    gen_lower_03             9950  (-50)
+    gen_median_01            9900  (-100)
+    gen_upper_04            10150  (+150)
+    gen_upper_07            10000  (+0)
+    gen_upper_05            10000  (+0)
+
+============================================================
+HAND #2
+------------------------------------------------------------
+  [  CO]  bots                  cards: 8d 9s     stack: 10000 <<<
+  [   D]  gen_lower_03          cards: 6d As     stack: 9950
+  [  SB]  gen_median_01         cards: 2h 9d     stack: 9900
+  [  BB]  gen_upper_04          cards: Ad Td     stack: 10150
+  [  MP]  gen_upper_07          cards: Tc 8c     stack: 10000
+  [  MP]  gen_upper_05          cards: Jh 3c     stack: 10000
+
+  --- preflop ---
+  >> leading: gen_upper_04 (High Card)
+  gen_median_01         small blind     50
+  gen_upper_04          big blind       100
+  gen_upper_07          raise           to 300
+  gen_upper_05          fold          
+  bots                  fold          
+  gen_lower_03          fold          
+  gen_median_01         fold          
+  gen_upper_04          call            200
+
+  --- flop ---  [ Th 8h Jd ]
+  >> leading: gen_upper_07 (Two Pair)
+  gen_upper_04          raise           to 357
+  gen_upper_07          raise           to 892
+  gen_upper_04          call            535
+
+  --- turn ---  [ Th 8h Jd 7s ]
+  >> leading: gen_upper_07 (Two Pair)
+  gen_upper_04          check         
+  gen_upper_07          raise           to 1582
+  gen_upper_04          fold          
+
+  >> UNCONTESTED
+     gen_upper_07 wins 4016 (main pot)
+
+  (if played to river: [ Th 8h Jd 7s Kd ])
+     bots                  8d 9s     Straight ** would tie <<<
+     gen_median_01         2h 9d     Straight ** would tie
+     gen_upper_07          Tc 8c     Two Pair
+     gen_upper_05          Jh 3c     Pair
+     gen_upper_04          Ad Td     Pair
+     gen_lower_03          6d As     High Card
+
+  Stacks after hand:
+    bots                    10000  (+0) <<<
+    gen_lower_03             9950  (+0)
+    gen_median_01            9850  (-50)
+    gen_upper_04             8958  (-1192)
+    gen_upper_07            11242  (+1242)
+    gen_upper_05            10000  (+0)
+
+============================================================
+FINAL RESULTS
+============================================================
+  bots                    10000  (+0) <<<
+  gen_lower_03             9950  (-50)
+  gen_median_01            9850  (-150)
+  gen_upper_04             8958  (-1042)
+  gen_upper_07            11242  (+1242)
+  gen_upper_05            10000  (+0)

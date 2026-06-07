@@ -1,0 +1,26 @@
+- Zinkevich, Johanson, Bowling & Piccione (2007), "Regret Minimization in Games with Incomplete Information" — CFR, the foundational algorithm.
+- https://proceedings.neurips.cc/paper/2007/hash/08d98638c6fcd194a4b1e6992063e944-Abstract.html
+
+- Lanctot, Waugh, Zinkevich & Bowling (2009), "Monte Carlo Sampling for Regret Minimization in Extensive Games" — MCCFR, the tractable sampling version.
+- https://proceedings.neurips.cc/paper_files/paper/2009/hash/00411460f7c92d2124a67ea0f4cb5f85-Abstract.html
+
+- Tammelin (2014), "Solving Large Imperfect Information Games Using CFR+" — the faster CFR variant you'd actually run.
+- https://arxiv.org/abs/1407.5042
+
+- Ganzfried & Sandholm (2014), "Potential-Aware Imperfect-Recall Abstraction with Earth Mover's Distance in Imperfect-Information Games" — the recipe for your sklearn card-abstraction step.
+- https://ojs.aaai.org/index.php/AAAI/article/view/8816
+
+- Brown & Sandholm (2019), "Superhuman AI for Multiplayer Poker" (Pluribus) — the architecture for 6-max specifically.
+- https://noambrown.com/papers/19-Science-Superhuman.pdf
+
+- Burch, Schmid, Moravcik, Morrill & Bowling (2018), "AIVAT: A New Variance Reduction Technique for Agent Evaluation in Imperfect-Information Games" — the upgrade beyond mirror dealing.
+- https://arxiv.org/abs/1612.06915
+
+- Lisy & Bowling (2017), "Equilibrium Approximation Quality of Current No-Limit Poker Bots" — Local Best Response, the cheap exploitability probe for your harness.
+- https://arxiv.org/abs/1612.07547
+
+- Johanson, Zinkevich & Bowling (2007), "Computing Robust Counter-Strategies" — Restricted Nash Response, the principled exploit-vs-safe dial.
+- https://poker.cs.ualberta.ca/publications/NIPS07-rnash.pdf
+
+- Johanson & Bowling (2009), "Data Biased Robust Counter Strategies" — RNR adapted for small samples, fits your 200-hand reality.
+- https://proceedings.mlr.press/v5/johanson09a.html

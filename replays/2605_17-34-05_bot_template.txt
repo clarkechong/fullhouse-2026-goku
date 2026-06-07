@@ -1,0 +1,92 @@
+Match: bot_template vs template, aggressor, shark, ref_bot_2, mathematician
+Hands: 2 | Seed: 42
+Starting stacks: 10000
+
+============================================================
+HAND #1
+------------------------------------------------------------
+  [   D]  bot_template          cards: Ad 6h     stack: 10000 <<<
+  [  SB]  template              cards: 8s Ks     stack: 10000
+  [  BB]  aggressor             cards: 9s Ts     stack: 10000
+  [  MP]  shark                 cards: 3c Ac     stack: 10000
+  [  MP]  ref_bot_2             cards: 7s 4c     stack: 10000
+  [  CO]  mathematician         cards: 6d 8h     stack: 10000
+
+  --- preflop ---
+  >> leading: bot_template (High Card) <<<
+  template              small blind     50
+  aggressor             big blind       100
+  shark                 fold          
+  ref_bot_2             fold          
+  mathematician         fold          
+  bot_template          fold          
+  template              fold          
+
+  >> UNCONTESTED
+     aggressor wins 150 (main pot)
+
+  (if played to river: [ 7h 6s 5d 7d 2c ])
+     ref_bot_2             7s 4c     Trips ** would win
+     bot_template          Ad 6h     Two Pair <<<
+     mathematician         6d 8h     Two Pair
+     shark                 3c Ac     Pair
+     template              8s Ks     Pair
+     aggressor             9s Ts     Pair
+
+  Stacks after hand:
+    bot_template            10000  (+0) <<<
+    template                 9950  (-50)
+    aggressor               10050  (+50)
+    shark                   10000  (+0)
+    ref_bot_2               10000  (+0)
+    mathematician           10000  (+0)
+
+============================================================
+HAND #2
+------------------------------------------------------------
+  [  CO]  bot_template          cards: 7s 2s     stack: 10000 <<<
+  [   D]  template              cards: Td 4c     stack: 9950
+  [  SB]  aggressor             cards: 4s 5h     stack: 10050
+  [  BB]  shark                 cards: Qd 6d     stack: 10000
+  [  MP]  ref_bot_2             cards: Th Qh     stack: 10000
+  [  MP]  mathematician         cards: 9d Kd     stack: 10000
+
+  --- preflop ---
+  >> leading: mathematician (High Card)
+  aggressor             small blind     50
+  shark                 big blind       100
+  ref_bot_2             fold          
+  mathematician         fold          
+  bot_template          fold          
+  template              fold          
+  aggressor             raise           to 400
+  shark                 fold          
+
+  >> UNCONTESTED
+     aggressor wins 500 (main pot)
+
+  (if played to river: [ 5c 3c 2c 8c Jd ])
+     template              Td 4c     Flush ** would win
+     aggressor             4s 5h     Pair
+     bot_template          7s 2s     Pair <<<
+     mathematician         9d Kd     High Card
+     ref_bot_2             Th Qh     High Card
+     shark                 Qd 6d     High Card
+
+  Stacks after hand:
+    bot_template            10000  (+0) <<<
+    template                 9950  (+0)
+    aggressor               10150  (+100)
+    shark                    9900  (-100)
+    ref_bot_2               10000  (+0)
+    mathematician           10000  (+0)
+
+============================================================
+FINAL RESULTS
+============================================================
+  bot_template            10000  (+0) <<<
+  template                 9950  (-50)
+  aggressor               10150  (+150)
+  shark                    9900  (-100)
+  ref_bot_2               10000  (+0)
+  mathematician           10000  (+0)

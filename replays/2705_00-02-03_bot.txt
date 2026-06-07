@@ -1,0 +1,620 @@
+Match: bots vs aggro_bot, positional_bot
+Hands: 20 | Seed: 100
+Starting stacks: 10000
+
+============================================================
+HAND #1
+------------------------------------------------------------
+  [   D]  bots                  cards: Qs 6s     stack: 10000 <<<
+  [  SB]  aggro_bot             cards: Kc As     stack: 10000
+  [  BB]  positional_bot        cards: Ts 5c     stack: 10000
+
+  --- preflop ---
+  >> leading: aggro_bot (High Card)
+  aggro_bot             small blind     50
+  positional_bot        big blind       100
+  bots                  fold          
+  aggro_bot             raise           to 200
+  positional_bot        fold          
+
+  >> UNCONTESTED
+     aggro_bot wins 300 (main pot)
+
+  (if played to river: [ 9h 8c Tc 3s Td ])
+     positional_bot        Ts 5c     Trips ** would win
+     aggro_bot             Kc As     Pair
+     bots                  Qs 6s     Pair <<<
+
+  Stacks after hand:
+    bots                    10000  (+0) <<<
+    aggro_bot               10100  (+100)
+    positional_bot           9900  (-100)
+
+============================================================
+HAND #2
+------------------------------------------------------------
+  [  BB]  bots                  cards: 5s 7h     stack: 10000 <<<
+  [   D]  aggro_bot             cards: 7s Kc     stack: 10100
+  [  SB]  positional_bot        cards: 5h Jc     stack: 9900
+
+  --- preflop ---
+  >> leading: aggro_bot (High Card)
+  positional_bot        small blind     50
+  bots                  big blind       100
+  aggro_bot             fold          
+  positional_bot        fold          
+
+  >> UNCONTESTED
+     bots wins 150 (main pot)
+
+  (if played to river: [ 8d 4c 5d 6s Qc ])
+     bots                  5s 7h     Straight ** would tie <<<
+     aggro_bot             7s Kc     Straight ** would tie
+     positional_bot        5h Jc     Pair
+
+  Stacks after hand:
+    bots                    10050  (+50) <<<
+    aggro_bot               10100  (+0)
+    positional_bot           9850  (-50)
+
+============================================================
+HAND #3
+------------------------------------------------------------
+  [  SB]  bots                  cards: 5d Ts     stack: 10050 <<<
+  [  BB]  aggro_bot             cards: As 7d     stack: 10100
+  [   D]  positional_bot        cards: 4h 2h     stack: 9850
+
+  --- preflop ---
+  >> leading: aggro_bot (High Card)
+  bots                  small blind     50
+  aggro_bot             big blind       100
+  positional_bot        fold          
+  bots                  raise           to 200
+  aggro_bot             fold          
+
+  >> UNCONTESTED
+     bots wins 300 (main pot)
+
+  (if played to river: [ 5c 5s Tc Ah 9c ])
+     bots                  5d Ts     Full House ** would win <<<
+     aggro_bot             As 7d     Two Pair
+     positional_bot        4h 2h     Pair
+
+  Stacks after hand:
+    bots                    10150  (+100) <<<
+    aggro_bot               10000  (-100)
+    positional_bot           9850  (+0)
+
+============================================================
+HAND #4
+------------------------------------------------------------
+  [   D]  bots                  cards: 9h 6s     stack: 10150 <<<
+  [  SB]  aggro_bot             cards: 5c 7s     stack: 10000
+  [  BB]  positional_bot        cards: Ks 4s     stack: 9850
+
+  --- preflop ---
+  >> leading: positional_bot (High Card)
+  aggro_bot             small blind     50
+  positional_bot        big blind       100
+  bots                  fold          
+  aggro_bot             call            50
+  positional_bot        check         
+
+  --- flop ---  [ 6h 5d Td ]
+  >> leading: aggro_bot (Pair)
+  aggro_bot             raise           to 100
+  positional_bot        call            100
+
+  --- turn ---  [ 6h 5d Td 3h ]
+  >> leading: aggro_bot (Pair)
+  aggro_bot             raise           to 220
+  positional_bot        call            220
+
+  --- river ---  [ 6h 5d Td 3h 4h ]
+  >> leading: aggro_bot (Straight)
+  aggro_bot             raise           to 630
+  positional_bot        call            630
+
+  >> SHOWDOWN
+     aggro_bot             5c 7s     Straight
+     positional_bot        Ks 4s     Pair
+     aggro_bot wins 2100 (main pot)
+
+  Stacks after hand:
+    bots                    10150  (+0) <<<
+    aggro_bot               11050  (+1050)
+    positional_bot           8800  (-1050)
+
+============================================================
+HAND #5
+------------------------------------------------------------
+  [  BB]  bots                  cards: Jd 3s     stack: 10150 <<<
+  [   D]  aggro_bot             cards: 7c 5c     stack: 11050
+  [  SB]  positional_bot        cards: Ks 3c     stack: 8800
+
+  --- preflop ---
+  >> leading: positional_bot (High Card)
+  positional_bot        small blind     50
+  bots                  big blind       100
+  aggro_bot             fold          
+  positional_bot        fold          
+
+  >> UNCONTESTED
+     bots wins 150 (main pot)
+
+  (if played to river: [ Td 6c 7h 4s 5s ])
+     bots                  Jd 3s     Straight ** would tie <<<
+     positional_bot        Ks 3c     Straight ** would tie
+     aggro_bot             7c 5c     Two Pair
+
+  Stacks after hand:
+    bots                    10200  (+50) <<<
+    aggro_bot               11050  (+0)
+    positional_bot           8750  (-50)
+
+============================================================
+HAND #6
+------------------------------------------------------------
+  [  SB]  bots                  cards: 6c Js     stack: 10200 <<<
+  [  BB]  aggro_bot             cards: 7d 8c     stack: 11050
+  [   D]  positional_bot        cards: Kd 6h     stack: 8750
+
+  --- preflop ---
+  >> leading: positional_bot (High Card)
+  bots                  small blind     50
+  aggro_bot             big blind       100
+  positional_bot        fold          
+  bots                  raise           to 200
+  aggro_bot             fold          
+
+  >> UNCONTESTED
+     bots wins 300 (main pot)
+
+  (if played to river: [ Qc Jh 7h 4s 4h ])
+     bots                  6c Js     Two Pair ** would win <<<
+     aggro_bot             7d 8c     Two Pair
+     positional_bot        Kd 6h     Pair
+
+  Stacks after hand:
+    bots                    10300  (+100) <<<
+    aggro_bot               10950  (-100)
+    positional_bot           8750  (+0)
+
+============================================================
+HAND #7
+------------------------------------------------------------
+  [   D]  bots                  cards: 9c 7h     stack: 10300 <<<
+  [  SB]  aggro_bot             cards: Js 6d     stack: 10950
+  [  BB]  positional_bot        cards: Qs 4s     stack: 8750
+
+  --- preflop ---
+  >> leading: positional_bot (High Card)
+  aggro_bot             small blind     50
+  positional_bot        big blind       100
+  bots                  fold          
+  aggro_bot             call            50
+  positional_bot        check         
+
+  --- flop ---  [ Qh Ts Th ]
+  >> leading: positional_bot (Two Pair)
+  aggro_bot             check         
+  positional_bot        raise           to 100
+  aggro_bot             call            100
+
+  --- turn ---  [ Qh Ts Th Jd ]
+  >> leading: positional_bot (Two Pair)
+  aggro_bot             raise           to 220
+  positional_bot        call            220
+
+  --- river ---  [ Qh Ts Th Jd Td ]
+  >> leading: positional_bot (Full House)
+  aggro_bot             raise           to 462
+  positional_bot        raise           to 1438
+  aggro_bot             call            976
+
+  >> SHOWDOWN
+     aggro_bot             Js 6d     Full House
+     positional_bot        Qs 4s     Full House
+     positional_bot wins 3716 (main pot)
+
+  Stacks after hand:
+    bots                    10300  (+0) <<<
+    aggro_bot                9092  (-1858)
+    positional_bot          10608  (+1858)
+
+============================================================
+HAND #8
+------------------------------------------------------------
+  [  BB]  bots                  cards: Kc Jc     stack: 10300 <<<
+  [   D]  aggro_bot             cards: Qs 7d     stack: 9092
+  [  SB]  positional_bot        cards: 5c Th     stack: 10608
+
+  --- preflop ---
+  >> leading: bots (High Card) <<<
+  positional_bot        small blind     50
+  bots                  big blind       100
+  aggro_bot             fold          
+  positional_bot        fold          
+
+  >> UNCONTESTED
+     bots wins 150 (main pot)
+
+  (if played to river: [ Qh 9d 2h 8d Jd ])
+     positional_bot        5c Th     Straight ** would win
+     aggro_bot             Qs 7d     Pair
+     bots                  Kc Jc     Pair <<<
+
+  Stacks after hand:
+    bots                    10350  (+50) <<<
+    aggro_bot                9092  (+0)
+    positional_bot          10558  (-50)
+
+============================================================
+HAND #9
+------------------------------------------------------------
+  [  SB]  bots                  cards: Tc 5d     stack: 10350 <<<
+  [  BB]  aggro_bot             cards: 5s Jc     stack: 9092
+  [   D]  positional_bot        cards: 6h 2s     stack: 10558
+
+  --- preflop ---
+  >> leading: aggro_bot (High Card)
+  bots                  small blind     50
+  aggro_bot             big blind       100
+  positional_bot        fold          
+  bots                  raise           to 200
+  aggro_bot             fold          
+
+  >> UNCONTESTED
+     bots wins 300 (main pot)
+
+  (if played to river: [ 7d 7s Kh Ad 8s ])
+     aggro_bot             5s Jc     Pair ** would win
+     bots                  Tc 5d     Pair <<<
+     positional_bot        6h 2s     Pair
+
+  Stacks after hand:
+    bots                    10450  (+100) <<<
+    aggro_bot                8992  (-100)
+    positional_bot          10558  (+0)
+
+============================================================
+HAND #10
+------------------------------------------------------------
+  [   D]  bots                  cards: 8s 4s     stack: 10450 <<<
+  [  SB]  aggro_bot             cards: Qc Qh     stack: 8992
+  [  BB]  positional_bot        cards: 6d Ad     stack: 10558
+
+  --- preflop ---
+  >> leading: aggro_bot (Pair)
+  aggro_bot             small blind     50
+  positional_bot        big blind       100
+  bots                  fold          
+  aggro_bot             raise           to 200
+  positional_bot        fold          
+
+  >> UNCONTESTED
+     aggro_bot wins 300 (main pot)
+
+  (if played to river: [ As Kh 2s 3d 9d ])
+     positional_bot        6d Ad     Pair ** would win
+     aggro_bot             Qc Qh     Pair
+     bots                  8s 4s     High Card <<<
+
+  Stacks after hand:
+    bots                    10450  (+0) <<<
+    aggro_bot                9092  (+100)
+    positional_bot          10458  (-100)
+
+============================================================
+HAND #11
+------------------------------------------------------------
+  [  BB]  bots                  cards: Kh 5h     stack: 10450 <<<
+  [   D]  aggro_bot             cards: Qc 4s     stack: 9092
+  [  SB]  positional_bot        cards: Qd 6h     stack: 10458
+
+  --- preflop ---
+  >> leading: bots (High Card) <<<
+  positional_bot        small blind     50
+  bots                  big blind       100
+  aggro_bot             fold          
+  positional_bot        fold          
+
+  >> UNCONTESTED
+     bots wins 150 (main pot)
+
+  (if played to river: [ 2c 9h 3h Td 2h ])
+     bots                  Kh 5h     Flush ** would win <<<
+     aggro_bot             Qc 4s     Pair
+     positional_bot        Qd 6h     Pair
+
+  Stacks after hand:
+    bots                    10500  (+50) <<<
+    aggro_bot                9092  (+0)
+    positional_bot          10408  (-50)
+
+============================================================
+HAND #12
+------------------------------------------------------------
+  [  SB]  bots                  cards: Ac 7c     stack: 10500 <<<
+  [  BB]  aggro_bot             cards: Ah Qs     stack: 9092
+  [   D]  positional_bot        cards: 3s 4c     stack: 10408
+
+  --- preflop ---
+  >> leading: aggro_bot (High Card)
+  bots                  small blind     50
+  aggro_bot             big blind       100
+  positional_bot        fold          
+  bots                  raise           to 200
+  aggro_bot             call            100
+
+  --- flop ---  [ 6d Th 8d ]
+  >> leading: aggro_bot (High Card)
+  bots                  check         
+  aggro_bot             check         
+
+  --- turn ---  [ 6d Th 8d Ts ]
+  >> leading: aggro_bot (Pair)
+  bots                  check         
+  aggro_bot             check         
+
+  --- river ---  [ 6d Th 8d Ts 9c ]
+  >> leading: bots (Straight) <<<
+  bots                  raise           to 300
+  aggro_bot             call            300
+
+  >> SHOWDOWN
+     bots                  Ac 7c     Straight
+     aggro_bot             Ah Qs     Pair
+     bots wins 1000 (main pot)
+
+  Stacks after hand:
+    bots                    11000  (+500) <<<
+    aggro_bot                8592  (-500)
+    positional_bot          10408  (+0)
+
+============================================================
+HAND #13
+------------------------------------------------------------
+  [   D]  bots                  cards: 3c Td     stack: 11000 <<<
+  [  SB]  aggro_bot             cards: 2s Kd     stack: 8592
+  [  BB]  positional_bot        cards: Qc 2d     stack: 10408
+
+  --- preflop ---
+  >> leading: aggro_bot (High Card)
+  aggro_bot             small blind     50
+  positional_bot        big blind       100
+  bots                  fold          
+  aggro_bot             call            50
+  positional_bot        check         
+
+  --- flop ---  [ Ah 6h 7h ]
+  >> leading: aggro_bot (High Card)
+  aggro_bot             check         
+  positional_bot        check         
+
+  --- turn ---  [ Ah 6h 7h Qs ]
+  >> leading: positional_bot (Pair)
+  aggro_bot             check         
+  positional_bot        raise           to 100
+  aggro_bot             call            100
+
+  --- river ---  [ Ah 6h 7h Qs Qd ]
+  >> leading: positional_bot (Trips)
+  aggro_bot             check         
+  positional_bot        raise           to 280
+  aggro_bot             call            280
+
+  >> SHOWDOWN
+     aggro_bot             2s Kd     Pair
+     positional_bot        Qc 2d     Trips
+     positional_bot wins 960 (main pot)
+
+  Stacks after hand:
+    bots                    11000  (+0) <<<
+    aggro_bot                8112  (-480)
+    positional_bot          10888  (+480)
+
+============================================================
+HAND #14
+------------------------------------------------------------
+  [  BB]  bots                  cards: 6h Qd     stack: 11000 <<<
+  [   D]  aggro_bot             cards: 4h Ah     stack: 8112
+  [  SB]  positional_bot        cards: Kd 3d     stack: 10888
+
+  --- preflop ---
+  >> leading: aggro_bot (High Card)
+  positional_bot        small blind     50
+  bots                  big blind       100
+  aggro_bot             fold          
+  positional_bot        fold          
+
+  >> UNCONTESTED
+     bots wins 150 (main pot)
+
+  (if played to river: [ 5c 4d Kc 5d Kh ])
+     positional_bot        Kd 3d     Full House ** would win
+     aggro_bot             4h Ah     Two Pair
+     bots                  6h Qd     Two Pair <<<
+
+  Stacks after hand:
+    bots                    11050  (+50) <<<
+    aggro_bot                8112  (+0)
+    positional_bot          10838  (-50)
+
+============================================================
+HAND #15
+------------------------------------------------------------
+  [  SB]  bots                  cards: Qd 4s     stack: 11050 <<<
+  [  BB]  aggro_bot             cards: 2c 9d     stack: 8112
+  [   D]  positional_bot        cards: 7s Qc     stack: 10838
+
+  --- preflop ---
+  >> leading: positional_bot (High Card)
+  bots                  small blind     50
+  aggro_bot             big blind       100
+  positional_bot        fold          
+  bots                  raise           to 200
+  aggro_bot             fold          
+
+  >> UNCONTESTED
+     bots wins 300 (main pot)
+
+  (if played to river: [ As 8s 3d 8h 6s ])
+     positional_bot        7s Qc     Pair ** would win
+     bots                  Qd 4s     Pair <<<
+     aggro_bot             2c 9d     Pair
+
+  Stacks after hand:
+    bots                    11150  (+100) <<<
+    aggro_bot                8012  (-100)
+    positional_bot          10838  (+0)
+
+============================================================
+HAND #16
+------------------------------------------------------------
+  [   D]  bots                  cards: 4c Kd     stack: 11150 <<<
+  [  SB]  aggro_bot             cards: Qc 3c     stack: 8012
+  [  BB]  positional_bot        cards: 4d 5h     stack: 10838
+
+  --- preflop ---
+  >> leading: bots (High Card) <<<
+  aggro_bot             small blind     50
+  positional_bot        big blind       100
+  bots                  fold          
+  aggro_bot             call            50
+  positional_bot        check         
+
+  --- flop ---  [ Th 8d Qs ]
+  >> leading: aggro_bot (Pair)
+  aggro_bot             raise           to 110
+  positional_bot        fold          
+
+  >> UNCONTESTED
+     aggro_bot wins 310 (main pot)
+
+  (if played to river: [ Th 8d Qs 6d Js ])
+     aggro_bot             Qc 3c     Pair ** would win
+     bots                  4c Kd     High Card <<<
+     positional_bot        4d 5h     High Card
+
+  Stacks after hand:
+    bots                    11150  (+0) <<<
+    aggro_bot                8112  (+100)
+    positional_bot          10738  (-100)
+
+============================================================
+HAND #17
+------------------------------------------------------------
+  [  BB]  bots                  cards: 6h Jd     stack: 11150 <<<
+  [   D]  aggro_bot             cards: 3c 4h     stack: 8112
+  [  SB]  positional_bot        cards: 8d 2s     stack: 10738
+
+  --- preflop ---
+  >> leading: bots (High Card) <<<
+  positional_bot        small blind     50
+  bots                  big blind       100
+  aggro_bot             fold          
+  positional_bot        fold          
+
+  >> UNCONTESTED
+     bots wins 150 (main pot)
+
+  (if played to river: [ 9h 7d 3d Jh 7s ])
+     bots                  6h Jd     Two Pair ** would win <<<
+     aggro_bot             3c 4h     Two Pair
+     positional_bot        8d 2s     Pair
+
+  Stacks after hand:
+    bots                    11200  (+50) <<<
+    aggro_bot                8112  (+0)
+    positional_bot          10688  (-50)
+
+============================================================
+HAND #18
+------------------------------------------------------------
+  [  SB]  bots                  cards: Kc 2d     stack: 11200 <<<
+  [  BB]  aggro_bot             cards: 2c 3c     stack: 8112
+  [   D]  positional_bot        cards: 5s 2h     stack: 10688
+
+  --- preflop ---
+  >> leading: bots (High Card) <<<
+  bots                  small blind     50
+  aggro_bot             big blind       100
+  positional_bot        fold          
+  bots                  raise           to 200
+  aggro_bot             fold          
+
+  >> UNCONTESTED
+     bots wins 300 (main pot)
+
+  (if played to river: [ 4s 7h As 8s 5d ])
+     aggro_bot             2c 3c     Straight ** would win
+     positional_bot        5s 2h     Pair
+     bots                  Kc 2d     High Card <<<
+
+  Stacks after hand:
+    bots                    11300  (+100) <<<
+    aggro_bot                8012  (-100)
+    positional_bot          10688  (+0)
+
+============================================================
+HAND #19
+------------------------------------------------------------
+  [   D]  bots                  cards: 5h 6d     stack: 11300 <<<
+  [  SB]  aggro_bot             cards: Ah As     stack: 8012
+  [  BB]  positional_bot        cards: Ts 4d     stack: 10688
+
+  --- preflop ---
+  >> leading: aggro_bot (Pair)
+  aggro_bot             small blind     50
+  positional_bot        big blind       100
+  bots                  fold          
+  aggro_bot             raise           to 200
+  positional_bot        fold          
+
+  >> UNCONTESTED
+     aggro_bot wins 300 (main pot)
+
+  (if played to river: [ Kh Ac 8h 2h 2d ])
+     aggro_bot             Ah As     Full House ** would win
+     positional_bot        Ts 4d     Pair
+     bots                  5h 6d     Pair <<<
+
+  Stacks after hand:
+    bots                    11300  (+0) <<<
+    aggro_bot                8112  (+100)
+    positional_bot          10588  (-100)
+
+============================================================
+HAND #20
+------------------------------------------------------------
+  [  BB]  bots                  cards: Jc 2d     stack: 11300 <<<
+  [   D]  aggro_bot             cards: 4s 3d     stack: 8112
+  [  SB]  positional_bot        cards: Js 8s     stack: 10588
+
+  --- preflop ---
+  >> leading: positional_bot (High Card)
+  positional_bot        small blind     50
+  bots                  big blind       100
+  aggro_bot             fold          
+  positional_bot        fold          
+
+  >> UNCONTESTED
+     bots wins 150 (main pot)
+
+  (if played to river: [ Ts Th As 3h 5d ])
+     aggro_bot             4s 3d     Two Pair ** would win
+     positional_bot        Js 8s     Pair
+     bots                  Jc 2d     Pair <<<
+
+  Stacks after hand:
+    bots                    11350  (+50) <<<
+    aggro_bot                8112  (+0)
+    positional_bot          10538  (-50)
+
+============================================================
+FINAL RESULTS
+============================================================
+  bots                    11350  (+1350) <<<
+  aggro_bot                8112  (-1888)
+  positional_bot          10538  (+538)

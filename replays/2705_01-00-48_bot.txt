@@ -1,0 +1,1528 @@
+Match: bots vs gen_lower_01, gen_upper_07, gen_median_02, gen_median_06, gen_upper_04
+Hands: 36 | Seed: 100
+Starting stacks: 10000
+
+============================================================
+HAND #1
+------------------------------------------------------------
+  [   D]  bots                  cards: Qs 6s     stack: 10000 <<<
+  [  SB]  gen_lower_01          cards: Kc As     stack: 10000
+  [  BB]  gen_upper_07          cards: Ts 5c     stack: 10000
+  [  MP]  gen_median_02         cards: 9h 8c     stack: 10000
+  [  MP]  gen_median_06         cards: Tc 3s     stack: 10000
+  [  CO]  gen_upper_04          cards: Td Ah     stack: 10000
+
+  --- preflop ---
+  >> leading: gen_lower_01 (High Card)
+  gen_lower_01          small blind     50
+  gen_upper_07          big blind       100
+  gen_median_02         fold          
+  gen_median_06         fold          
+  gen_upper_04          raise           to 229
+  bots                  fold          
+  gen_lower_01          raise           to 687
+  gen_upper_07          fold          
+  gen_upper_04          fold          
+
+  >> UNCONTESTED
+     gen_lower_01 wins 1016 (main pot)
+
+  (if played to river: [ 4d 7s 8h Ac Qc ])
+     gen_lower_01          Kc As     Pair ** would win
+     gen_upper_04          Td Ah     Pair
+     bots                  Qs 6s     Pair <<<
+     gen_median_02         9h 8c     Pair
+     gen_upper_07          Ts 5c     High Card
+     gen_median_06         Tc 3s     High Card
+
+  Stacks after hand:
+    bots                    10000  (+0) <<<
+    gen_lower_01            10329  (+329)
+    gen_upper_07             9900  (-100)
+    gen_median_02           10000  (+0)
+    gen_median_06           10000  (+0)
+    gen_upper_04             9771  (-229)
+
+============================================================
+HAND #2
+------------------------------------------------------------
+  [  CO]  bots                  cards: 5s 7h     stack: 10000 <<<
+  [   D]  gen_lower_01          cards: 7s Kc     stack: 10329
+  [  SB]  gen_upper_07          cards: 5h Jc     stack: 9900
+  [  BB]  gen_median_02         cards: 8d 4c     stack: 10000
+  [  MP]  gen_median_06         cards: 5d 6s     stack: 10000
+  [  MP]  gen_upper_04          cards: Qc Ac     stack: 9771
+
+  --- preflop ---
+  >> leading: gen_upper_04 (High Card)
+  gen_upper_07          small blind     50
+  gen_median_02         big blind       100
+  gen_median_06         fold          
+  gen_upper_04          raise           to 229
+  bots                  fold          
+  gen_lower_01          fold          
+  gen_upper_07          fold          
+  gen_median_02         fold          
+
+  >> UNCONTESTED
+     gen_upper_04 wins 379 (main pot)
+
+  (if played to river: [ 3h Kh 9c Kd 9h ])
+     gen_lower_01          7s Kc     Full House ** would win
+     gen_upper_04          Qc Ac     Two Pair
+     gen_upper_07          5h Jc     Two Pair
+     gen_median_02         8d 4c     Two Pair
+     bots                  5s 7h     Two Pair <<<
+     gen_median_06         5d 6s     Two Pair
+
+  Stacks after hand:
+    bots                    10000  (+0) <<<
+    gen_lower_01            10329  (+0)
+    gen_upper_07             9850  (-50)
+    gen_median_02            9900  (-100)
+    gen_median_06           10000  (+0)
+    gen_upper_04             9921  (+150)
+
+============================================================
+HAND #3
+------------------------------------------------------------
+  [  MP]  bots                  cards: 5d Ts     stack: 10000 <<<
+  [  CO]  gen_lower_01          cards: As 7d     stack: 10329
+  [   D]  gen_upper_07          cards: 4h 2h     stack: 9850
+  [  SB]  gen_median_02         cards: 5c 5s     stack: 9900
+  [  BB]  gen_median_06         cards: Tc Ah     stack: 10000
+  [  MP]  gen_upper_04          cards: 9c 3s     stack: 9921
+
+  --- preflop ---
+  >> leading: gen_median_02 (Pair)
+  gen_median_02         small blind     50
+  gen_median_06         big blind       100
+  gen_upper_04          fold          
+  bots                  fold          
+  gen_lower_01          fold          
+  gen_upper_07          fold          
+  gen_median_02         raise           to 300
+  gen_median_06         raise           to 840
+  gen_median_02         fold          
+
+  >> UNCONTESTED
+     gen_median_06 wins 1140 (main pot)
+
+  (if played to river: [ Jd Ks 9h 3h Kh ])
+     gen_upper_07          4h 2h     Flush ** would win
+     gen_upper_04          9c 3s     Two Pair
+     gen_median_02         5c 5s     Two Pair
+     gen_median_06         Tc Ah     Pair
+     gen_lower_01          As 7d     Pair
+     bots                  5d Ts     Pair <<<
+
+  Stacks after hand:
+    bots                    10000  (+0) <<<
+    gen_lower_01            10329  (+0)
+    gen_upper_07             9850  (+0)
+    gen_median_02            9600  (-300)
+    gen_median_06           10300  (+300)
+    gen_upper_04             9921  (+0)
+
+============================================================
+HAND #4
+------------------------------------------------------------
+  [  MP]  bots                  cards: 9h 6s     stack: 10000 <<<
+  [  MP]  gen_lower_01          cards: 5c 7s     stack: 10329
+  [  CO]  gen_upper_07          cards: Ks 4s     stack: 9850
+  [   D]  gen_median_02         cards: 6h 5d     stack: 9600
+  [  SB]  gen_median_06         cards: Td 3h     stack: 10300
+  [  BB]  gen_upper_04          cards: 4h 3c     stack: 9921
+
+  --- preflop ---
+  >> leading: gen_upper_07 (High Card)
+  gen_median_06         small blind     50
+  gen_upper_04          big blind       100
+  bots                  fold          
+  gen_lower_01          fold          
+  gen_upper_07          raise           to 220
+  gen_median_02         fold          
+  gen_median_06         fold          
+  gen_upper_04          fold          
+
+  >> UNCONTESTED
+     gen_upper_07 wins 370 (main pot)
+
+  (if played to river: [ Js 4d As Ah 6c ])
+     bots                  9h 6s     Two Pair ** would tie <<<
+     gen_median_02         6h 5d     Two Pair ** would tie
+     gen_upper_07          Ks 4s     Two Pair
+     gen_upper_04          4h 3c     Two Pair
+     gen_median_06         Td 3h     Pair
+     gen_lower_01          5c 7s     Pair
+
+  Stacks after hand:
+    bots                    10000  (+0) <<<
+    gen_lower_01            10329  (+0)
+    gen_upper_07            10000  (+150)
+    gen_median_02            9600  (+0)
+    gen_median_06           10250  (-50)
+    gen_upper_04             9821  (-100)
+
+============================================================
+HAND #5
+------------------------------------------------------------
+  [  BB]  bots                  cards: Jd 3s     stack: 10000 <<<
+  [  MP]  gen_lower_01          cards: 7c 5c     stack: 10329
+  [  MP]  gen_upper_07          cards: Ks 3c     stack: 10000
+  [  CO]  gen_median_02         cards: Td 6c     stack: 9600
+  [   D]  gen_median_06         cards: 7h 4s     stack: 10250
+  [  SB]  gen_upper_04          cards: 5s Kc     stack: 9821
+
+  --- preflop ---
+  >> leading: gen_upper_04 (High Card)
+  gen_upper_04          small blind     50
+  bots                  big blind       100
+  gen_lower_01          fold          
+  gen_upper_07          fold          
+  gen_median_02         fold          
+  gen_median_06         fold          
+  gen_upper_04          raise           to 270
+  bots                  fold          
+
+  >> UNCONTESTED
+     gen_upper_04 wins 370 (main pot)
+
+  (if played to river: [ Jh Ts Qc 7d 4c ])
+     gen_median_06         7h 4s     Two Pair ** would win
+     bots                  Jd 3s     Pair <<<
+     gen_median_02         Td 6c     Pair
+     gen_lower_01          7c 5c     Pair
+     gen_upper_07          Ks 3c     High Card
+     gen_upper_04          5s Kc     High Card
+
+  Stacks after hand:
+    bots                     9900  (-100) <<<
+    gen_lower_01            10329  (+0)
+    gen_upper_07            10000  (+0)
+    gen_median_02            9600  (+0)
+    gen_median_06           10250  (+0)
+    gen_upper_04             9921  (+100)
+
+============================================================
+HAND #6
+------------------------------------------------------------
+  [  SB]  bots                  cards: 6c Js     stack: 9900 <<<
+  [  BB]  gen_lower_01          cards: 7d 8c     stack: 10329
+  [  MP]  gen_upper_07          cards: Kd 6h     stack: 10000
+  [  MP]  gen_median_02         cards: Qc Jh     stack: 9600
+  [  CO]  gen_median_06         cards: 7h 4s     stack: 10250
+  [   D]  gen_upper_04          cards: 4h Qh     stack: 9921
+
+  --- preflop ---
+  >> leading: gen_upper_07 (High Card)
+  bots                  small blind     50
+  gen_lower_01          big blind       100
+  gen_upper_07          fold          
+  gen_median_02         raise           to 200
+  gen_median_06         fold          
+  gen_upper_04          fold          
+  bots                  fold          
+  gen_lower_01          fold          
+
+  >> UNCONTESTED
+     gen_median_02 wins 350 (main pot)
+
+  (if played to river: [ 9h 5c 4c Ah 8d ])
+     gen_lower_01          7d 8c     Pair ** would win
+     gen_upper_04          4h Qh     Pair
+     gen_median_06         7h 4s     Pair
+     gen_upper_07          Kd 6h     High Card
+     gen_median_02         Qc Jh     High Card
+     bots                  6c Js     High Card <<<
+
+  Stacks after hand:
+    bots                     9850  (-50) <<<
+    gen_lower_01            10229  (-100)
+    gen_upper_07            10000  (+0)
+    gen_median_02            9750  (+150)
+    gen_median_06           10250  (+0)
+    gen_upper_04             9921  (+0)
+
+============================================================
+HAND #7
+------------------------------------------------------------
+  [   D]  bots                  cards: 9c 7h     stack: 9850 <<<
+  [  SB]  gen_lower_01          cards: Js 6d     stack: 10229
+  [  BB]  gen_upper_07          cards: Qs 4s     stack: 10000
+  [  MP]  gen_median_02         cards: Qh Ts     stack: 9750
+  [  MP]  gen_median_06         cards: Th Jd     stack: 10250
+  [  CO]  gen_upper_04          cards: Td 8h     stack: 9921
+
+  --- preflop ---
+  >> leading: gen_median_02 (High Card)
+  gen_lower_01          small blind     50
+  gen_upper_07          big blind       100
+  gen_median_02         raise           to 200
+  gen_median_06         fold          
+  gen_upper_04          fold          
+  bots                  fold          
+  gen_lower_01          fold          
+  gen_upper_07          call            100
+
+  --- flop ---  [ 8c 9s Kd ]
+  >> leading: gen_median_02 (High Card)
+  gen_upper_07          check         
+  gen_median_02         raise           to 247
+  gen_upper_07          call            247
+
+  --- turn ---  [ 8c 9s Kd 8s ]
+  >> leading: gen_median_02 (Pair)
+  gen_upper_07          check         
+  gen_median_02         check         
+
+  --- river ---  [ 8c 9s Kd 8s Ks ]
+  >> leading: gen_upper_07 (Flush)
+  gen_upper_07          raise           to 708
+  gen_median_02         call            708
+
+  >> SHOWDOWN
+     gen_upper_07          Qs 4s     Flush
+     gen_median_02         Qh Ts     Two Pair
+     gen_upper_07 wins 150 (main pot)
+     gen_upper_07 wins 2210 (side pot)
+
+  Stacks after hand:
+    bots                     9850  (+0) <<<
+    gen_lower_01            10179  (-50)
+    gen_upper_07            11205  (+1205)
+    gen_median_02            8595  (-1155)
+    gen_median_06           10250  (+0)
+    gen_upper_04             9921  (+0)
+
+============================================================
+HAND #8
+------------------------------------------------------------
+  [  CO]  bots                  cards: Kc Jc     stack: 9850 <<<
+  [   D]  gen_lower_01          cards: Qs 7d     stack: 10179
+  [  SB]  gen_upper_07          cards: 5c Th     stack: 11205
+  [  BB]  gen_median_02         cards: Qh 9d     stack: 8595
+  [  MP]  gen_median_06         cards: 2h 8d     stack: 10250
+  [  MP]  gen_upper_04          cards: Jd 8c     stack: 9921
+
+  --- preflop ---
+  >> leading: bots (High Card) <<<
+  gen_upper_07          small blind     50
+  gen_median_02         big blind       100
+  gen_median_06         fold          
+  gen_upper_04          fold          
+  bots                  raise           to 300
+  gen_lower_01          fold          
+  gen_upper_07          fold          
+  gen_median_02         fold          
+
+  >> UNCONTESTED
+     bots wins 450 (main pot)
+
+  (if played to river: [ 7h Qc Ts 5s 9s ])
+     bots                  Kc Jc     Straight ** would win <<<
+     gen_upper_04          Jd 8c     Straight
+     gen_median_02         Qh 9d     Two Pair
+     gen_lower_01          Qs 7d     Two Pair
+     gen_upper_07          5c Th     Two Pair
+     gen_median_06         2h 8d     High Card
+
+  Stacks after hand:
+    bots                    10000  (+150) <<<
+    gen_lower_01            10179  (+0)
+    gen_upper_07            11155  (-50)
+    gen_median_02            8495  (-100)
+    gen_median_06           10250  (+0)
+    gen_upper_04             9921  (+0)
+
+============================================================
+HAND #9
+------------------------------------------------------------
+  [  MP]  bots                  cards: Tc 5d     stack: 10000 <<<
+  [  CO]  gen_lower_01          cards: 5s Jc     stack: 10179
+  [   D]  gen_upper_07          cards: 6h 2s     stack: 11155
+  [  SB]  gen_median_02         cards: 7d 7s     stack: 8495
+  [  BB]  gen_median_06         cards: Kh Ad     stack: 10250
+  [  MP]  gen_upper_04          cards: 8s 4s     stack: 9921
+
+  --- preflop ---
+  >> leading: gen_median_02 (Pair)
+  gen_median_02         small blind     50
+  gen_median_06         big blind       100
+  gen_upper_04          raise           to 220
+  bots                  fold          
+  gen_lower_01          fold          
+  gen_upper_07          fold          
+  gen_median_02         fold          
+  gen_median_06         raise           to 660
+  gen_upper_04          fold          
+
+  >> UNCONTESTED
+     gen_median_06 wins 930 (main pot)
+
+  (if played to river: [ 9h 7h 8d 4c 6c ])
+     bots                  Tc 5d     Straight ** would win <<<
+     gen_lower_01          5s Jc     Straight
+     gen_median_02         7d 7s     Trips
+     gen_upper_04          8s 4s     Two Pair
+     gen_upper_07          6h 2s     Pair
+     gen_median_06         Kh Ad     High Card
+
+  Stacks after hand:
+    bots                    10000  (+0) <<<
+    gen_lower_01            10179  (+0)
+    gen_upper_07            11155  (+0)
+    gen_median_02            8445  (-50)
+    gen_median_06           10520  (+270)
+    gen_upper_04             9701  (-220)
+
+============================================================
+HAND #10
+------------------------------------------------------------
+  [  MP]  bots                  cards: 8s 4s     stack: 10000 <<<
+  [  MP]  gen_lower_01          cards: Qc Qh     stack: 10179
+  [  CO]  gen_upper_07          cards: 6d Ad     stack: 11155
+  [   D]  gen_median_02         cards: As Kh     stack: 8445
+  [  SB]  gen_median_06         cards: 2s 3d     stack: 10520
+  [  BB]  gen_upper_04          cards: 9d 7h     stack: 9701
+
+  --- preflop ---
+  >> leading: gen_lower_01 (Pair)
+  gen_median_06         small blind     50
+  gen_upper_04          big blind       100
+  bots                  fold          
+  gen_lower_01          raise           to 350
+  gen_upper_07          call            350
+  gen_median_02         raise           to 875
+  gen_median_06         fold          
+  gen_upper_04          fold          
+  gen_lower_01          ALL IN        
+  gen_upper_07          fold          
+  gen_median_02         ALL IN        
+
+  --- river ---  [ 4c 3h 5h Ks Kd ]
+  >> leading: gen_median_02 (Trips)
+
+  >> SHOWDOWN
+     gen_lower_01          Qc Qh     Two Pair
+     gen_median_02         As Kh     Trips
+     gen_median_02 wins 250 (main pot)
+     gen_median_02 wins 200 (side pot)
+     gen_median_02 wins 750 (side pot)
+     gen_median_02 wins 16190 (side pot)
+     gen_lower_01 wins 1734 (side pot)
+
+  Stacks after hand:
+    bots                    10000  (+0) <<<
+    gen_lower_01             1734  (-8445)
+    gen_upper_07            10805  (-350)
+    gen_median_02           17390  (+8945)
+    gen_median_06           10470  (-50)
+    gen_upper_04             9601  (-100)
+
+============================================================
+HAND #11
+------------------------------------------------------------
+  [  BB]  bots                  cards: Kh 5h     stack: 10000 <<<
+  [  MP]  gen_lower_01          cards: Qc 4s     stack: 1734
+  [  MP]  gen_upper_07          cards: Qd 6h     stack: 10805
+  [  CO]  gen_median_02         cards: 2c 9h     stack: 17390
+  [   D]  gen_median_06         cards: 3h Td     stack: 10470
+  [  SB]  gen_upper_04          cards: 2h Jh     stack: 9601
+
+  --- preflop ---
+  >> leading: bots (High Card) <<<
+  gen_upper_04          small blind     50
+  bots                  big blind       100
+  gen_lower_01          fold          
+  gen_upper_07          fold          
+  gen_median_02         fold          
+  gen_median_06         fold          
+  gen_upper_04          raise           to 270
+  bots                  fold          
+
+  >> UNCONTESTED
+     gen_upper_04 wins 370 (main pot)
+
+  (if played to river: [ Jc Ts 8s 9s As ])
+     gen_lower_01          Qc 4s     Flush ** would win
+     gen_upper_07          Qd 6h     Straight
+     gen_upper_04          2h Jh     Pair
+     gen_median_06         3h Td     Pair
+     gen_median_02         2c 9h     Pair
+     bots                  Kh 5h     High Card <<<
+
+  Stacks after hand:
+    bots                     9900  (-100) <<<
+    gen_lower_01             1734  (+0)
+    gen_upper_07            10805  (+0)
+    gen_median_02           17390  (+0)
+    gen_median_06           10470  (+0)
+    gen_upper_04             9701  (+100)
+
+============================================================
+HAND #12
+------------------------------------------------------------
+  [  SB]  bots                  cards: Ac 7c     stack: 9900 <<<
+  [  BB]  gen_lower_01          cards: Ah Qs     stack: 1734
+  [  MP]  gen_upper_07          cards: 3s 4c     stack: 10805
+  [  MP]  gen_median_02         cards: 6d Th     stack: 17390
+  [  CO]  gen_median_06         cards: 8d Ts     stack: 10470
+  [   D]  gen_upper_04          cards: 9c Qc     stack: 9701
+
+  --- preflop ---
+  >> leading: gen_lower_01 (High Card)
+  bots                  small blind     50
+  gen_lower_01          big blind       100
+  gen_upper_07          fold          
+  gen_median_02         fold          
+  gen_median_06         fold          
+  gen_upper_04          raise           to 229
+  bots                  fold          
+  gen_lower_01          call            129
+
+  --- flop ---  [ Js 6c 7d ]
+  >> leading: gen_lower_01 (High Card)
+  gen_lower_01          check         
+  gen_upper_04          check         
+
+  --- turn ---  [ Js 6c 7d 5h ]
+  >> leading: gen_lower_01 (High Card)
+  gen_lower_01          check         
+  gen_upper_04          check         
+
+  --- river ---  [ Js 6c 7d 5h Kc ]
+  >> leading: gen_lower_01 (High Card)
+  gen_lower_01          check         
+  gen_upper_04          check         
+
+  >> SHOWDOWN
+     gen_lower_01          Ah Qs     High Card
+     gen_upper_04          9c Qc     High Card
+     gen_lower_01 wins 150 (main pot)
+     gen_lower_01 wins 358 (side pot)
+
+  Stacks after hand:
+    bots                     9850  (-50) <<<
+    gen_lower_01             2013  (+279)
+    gen_upper_07            10805  (+0)
+    gen_median_02           17390  (+0)
+    gen_median_06           10470  (+0)
+    gen_upper_04             9472  (-229)
+
+============================================================
+HAND #13
+------------------------------------------------------------
+  [   D]  bots                  cards: 3c Td     stack: 9850 <<<
+  [  SB]  gen_lower_01          cards: 2s Kd     stack: 2013
+  [  BB]  gen_upper_07          cards: Qc 2d     stack: 10805
+  [  MP]  gen_median_02         cards: Ah 6h     stack: 17390
+  [  MP]  gen_median_06         cards: 7h Qs     stack: 10470
+  [  CO]  gen_upper_04          cards: Qd Qh     stack: 9472
+
+  --- preflop ---
+  >> leading: gen_upper_04 (Pair)
+  gen_lower_01          small blind     50
+  gen_upper_07          big blind       100
+  gen_median_02         raise           to 200
+  gen_median_06         fold          
+  gen_upper_04          raise           to 600
+  bots                  fold          
+  gen_lower_01          fold          
+  gen_upper_07          fold          
+  gen_median_02         fold          
+
+  >> UNCONTESTED
+     gen_upper_04 wins 950 (main pot)
+
+  (if played to river: [ 7c 3d 5d 8s 6d ])
+     gen_upper_04          Qd Qh     Pair ** would win
+     gen_median_06         7h Qs     Pair
+     gen_median_02         Ah 6h     Pair
+     bots                  3c Td     Pair <<<
+     gen_lower_01          2s Kd     High Card
+     gen_upper_07          Qc 2d     High Card
+
+  Stacks after hand:
+    bots                     9850  (+0) <<<
+    gen_lower_01             1963  (-50)
+    gen_upper_07            10705  (-100)
+    gen_median_02           17190  (-200)
+    gen_median_06           10470  (+0)
+    gen_upper_04             9822  (+350)
+
+============================================================
+HAND #14
+------------------------------------------------------------
+  [  CO]  bots                  cards: 6h Qd     stack: 9850 <<<
+  [   D]  gen_lower_01          cards: 4h Ah     stack: 1963
+  [  SB]  gen_upper_07          cards: Kd 3d     stack: 10705
+  [  BB]  gen_median_02         cards: 5c 4d     stack: 17190
+  [  MP]  gen_median_06         cards: Kc 5d     stack: 10470
+  [  MP]  gen_upper_04          cards: Kh 8c     stack: 9822
+
+  --- preflop ---
+  >> leading: gen_lower_01 (High Card)
+  gen_upper_07          small blind     50
+  gen_median_02         big blind       100
+  gen_median_06         fold          
+  gen_upper_04          fold          
+  bots                  fold          
+  gen_lower_01          fold          
+  gen_upper_07          raise           to 250
+  gen_median_02         fold          
+
+  >> UNCONTESTED
+     gen_upper_07 wins 350 (main pot)
+
+  (if played to river: [ Td Qh 8s 6d Tc ])
+     bots                  6h Qd     Two Pair ** would win <<<
+     gen_upper_04          Kh 8c     Two Pair
+     gen_lower_01          4h Ah     Pair
+     gen_upper_07          Kd 3d     Pair
+     gen_median_06         Kc 5d     Pair
+     gen_median_02         5c 4d     Pair
+
+  Stacks after hand:
+    bots                     9850  (+0) <<<
+    gen_lower_01             1963  (+0)
+    gen_upper_07            10805  (+100)
+    gen_median_02           17090  (-100)
+    gen_median_06           10470  (+0)
+    gen_upper_04             9822  (+0)
+
+============================================================
+HAND #15
+------------------------------------------------------------
+  [  MP]  bots                  cards: Qd 4s     stack: 9850 <<<
+  [  CO]  gen_lower_01          cards: 2c 9d     stack: 1963
+  [   D]  gen_upper_07          cards: 7s Qc     stack: 10805
+  [  SB]  gen_median_02         cards: As 8s     stack: 17090
+  [  BB]  gen_median_06         cards: 3d 8h     stack: 10470
+  [  MP]  gen_upper_04          cards: 6s Kc     stack: 9822
+
+  --- preflop ---
+  >> leading: gen_median_02 (High Card)
+  gen_median_02         small blind     50
+  gen_median_06         big blind       100
+  gen_upper_04          fold          
+  bots                  fold          
+  gen_lower_01          fold          
+  gen_upper_07          fold          
+  gen_median_02         raise           to 300
+  gen_median_06         fold          
+
+  >> UNCONTESTED
+     gen_median_02 wins 400 (main pot)
+
+  (if played to river: [ 7h 4d 2s Ah 4h ])
+     bots                  Qd 4s     Trips ** would win <<<
+     gen_median_02         As 8s     Two Pair
+     gen_upper_07          7s Qc     Two Pair
+     gen_lower_01          2c 9d     Two Pair
+     gen_upper_04          6s Kc     Pair
+     gen_median_06         3d 8h     Pair
+
+  Stacks after hand:
+    bots                     9850  (+0) <<<
+    gen_lower_01             1963  (+0)
+    gen_upper_07            10805  (+0)
+    gen_median_02           17190  (+100)
+    gen_median_06           10370  (-100)
+    gen_upper_04             9822  (+0)
+
+============================================================
+HAND #16
+------------------------------------------------------------
+  [  MP]  bots                  cards: 4c Kd     stack: 9850 <<<
+  [  MP]  gen_lower_01          cards: Qc 3c     stack: 1963
+  [  CO]  gen_upper_07          cards: 4d 5h     stack: 10805
+  [   D]  gen_median_02         cards: Th 8d     stack: 17190
+  [  SB]  gen_median_06         cards: Qs 6d     stack: 10370
+  [  BB]  gen_upper_04          cards: Js 4s     stack: 9822
+
+  --- preflop ---
+  >> leading: bots (High Card) <<<
+  gen_median_06         small blind     50
+  gen_upper_04          big blind       100
+  bots                  fold          
+  gen_lower_01          fold          
+  gen_upper_07          fold          
+  gen_median_02         fold          
+  gen_median_06         call            50
+  gen_upper_04          raise           to 320
+  gen_median_06         fold          
+
+  >> UNCONTESTED
+     gen_upper_04 wins 420 (main pot)
+
+  (if played to river: [ Ad Tc Ah 7s Qh ])
+     gen_lower_01          Qc 3c     Two Pair ** would tie
+     gen_median_06         Qs 6d     Two Pair ** would tie
+     gen_median_02         Th 8d     Two Pair
+     bots                  4c Kd     Pair <<<
+     gen_upper_04          Js 4s     Pair
+     gen_upper_07          4d 5h     Pair
+
+  Stacks after hand:
+    bots                     9850  (+0) <<<
+    gen_lower_01             1963  (+0)
+    gen_upper_07            10805  (+0)
+    gen_median_02           17190  (+0)
+    gen_median_06           10270  (-100)
+    gen_upper_04             9922  (+100)
+
+============================================================
+HAND #17
+------------------------------------------------------------
+  [  BB]  bots                  cards: 6h Jd     stack: 9850 <<<
+  [  MP]  gen_lower_01          cards: 3c 4h     stack: 1963
+  [  MP]  gen_upper_07          cards: 8d 2s     stack: 10805
+  [  CO]  gen_median_02         cards: 9h 7d     stack: 17190
+  [   D]  gen_median_06         cards: 3d Jh     stack: 10270
+  [  SB]  gen_upper_04          cards: 7s Td     stack: 9922
+
+  --- preflop ---
+  >> leading: bots (High Card) <<<
+  gen_upper_04          small blind     50
+  bots                  big blind       100
+  gen_lower_01          fold          
+  gen_upper_07          fold          
+  gen_median_02         fold          
+  gen_median_06         fold          
+  gen_upper_04          raise           to 270
+  bots                  fold          
+
+  >> UNCONTESTED
+     gen_upper_04 wins 370 (main pot)
+
+  (if played to river: [ 4s 2h 9c Js Th ])
+     bots                  6h Jd     Pair ** would win <<<
+     gen_median_06         3d Jh     Pair
+     gen_upper_04          7s Td     Pair
+     gen_median_02         9h 7d     Pair
+     gen_lower_01          3c 4h     Pair
+     gen_upper_07          8d 2s     Pair
+
+  Stacks after hand:
+    bots                     9750  (-100) <<<
+    gen_lower_01             1963  (+0)
+    gen_upper_07            10805  (+0)
+    gen_median_02           17190  (+0)
+    gen_median_06           10270  (+0)
+    gen_upper_04            10022  (+100)
+
+============================================================
+HAND #18
+------------------------------------------------------------
+  [  SB]  bots                  cards: Kc 2d     stack: 9750 <<<
+  [  BB]  gen_lower_01          cards: 2c 3c     stack: 1963
+  [  MP]  gen_upper_07          cards: 5s 2h     stack: 10805
+  [  MP]  gen_median_02         cards: 4s 7h     stack: 17190
+  [  CO]  gen_median_06         cards: As 8s     stack: 10270
+  [   D]  gen_upper_04          cards: 5d 8h     stack: 10022
+
+  --- preflop ---
+  >> leading: gen_median_06 (High Card)
+  bots                  small blind     50
+  gen_lower_01          big blind       100
+  gen_upper_07          fold          
+  gen_median_02         fold          
+  gen_median_06         raise           to 225
+  gen_upper_04          fold          
+  bots                  fold          
+  gen_lower_01          fold          
+
+  >> UNCONTESTED
+     gen_median_06 wins 375 (main pot)
+
+  (if played to river: [ 5h Qs 2s 4h Th ])
+     gen_upper_07          5s 2h     Two Pair ** would win
+     gen_upper_04          5d 8h     Pair
+     gen_median_02         4s 7h     Pair
+     bots                  Kc 2d     Pair <<<
+     gen_lower_01          2c 3c     Pair
+     gen_median_06         As 8s     High Card
+
+  Stacks after hand:
+    bots                     9700  (-50) <<<
+    gen_lower_01             1863  (-100)
+    gen_upper_07            10805  (+0)
+    gen_median_02           17190  (+0)
+    gen_median_06           10420  (+150)
+    gen_upper_04            10022  (+0)
+
+============================================================
+HAND #19
+------------------------------------------------------------
+  [   D]  bots                  cards: 5h 6d     stack: 9700 <<<
+  [  SB]  gen_lower_01          cards: Ah As     stack: 1863
+  [  BB]  gen_upper_07          cards: Ts 4d     stack: 10805
+  [  MP]  gen_median_02         cards: Kh Ac     stack: 17190
+  [  MP]  gen_median_06         cards: 8h 2h     stack: 10420
+  [  CO]  gen_upper_04          cards: 2d 2s     stack: 10022
+
+  --- preflop ---
+  >> leading: gen_lower_01 (Pair)
+  gen_lower_01          small blind     50
+  gen_upper_07          big blind       100
+  gen_median_02         raise           to 250
+  gen_median_06         fold          
+  gen_upper_04          fold          
+  bots                  fold          
+  gen_lower_01          raise           to 750
+  gen_upper_07          fold          
+  gen_median_02         raise           to 2250
+  gen_lower_01          ALL IN        
+
+  --- flop ---  [ 4c 3d 8c ]
+  >> leading: gen_lower_01 (Pair)
+  gen_median_02         raise           to 2317
+
+  --- turn ---  [ 4c 3d 8c Jh ]
+  >> leading: gen_lower_01 (Pair)
+  gen_median_02         raise           to 2612
+
+  --- river ---  [ 4c 3d 8c Jh Td ]
+  >> leading: gen_lower_01 (Pair)
+  gen_median_02         check         
+
+  >> SHOWDOWN
+     gen_lower_01          Ah As     Pair
+     gen_median_02         Kh Ac     High Card
+     gen_lower_01 wins 300 (main pot)
+     gen_lower_01 wins 3526 (side pot)
+     gen_median_02 wins 5316 (side pot)
+
+  Stacks after hand:
+    bots                     9700  (+0) <<<
+    gen_lower_01             3826  (+1963)
+    gen_upper_07            10705  (-100)
+    gen_median_02           15327  (-1863)
+    gen_median_06           10420  (+0)
+    gen_upper_04            10022  (+0)
+
+============================================================
+HAND #20
+------------------------------------------------------------
+  [  CO]  bots                  cards: Jc 2d     stack: 9700 <<<
+  [   D]  gen_lower_01          cards: 4s 3d     stack: 3826
+  [  SB]  gen_upper_07          cards: Js 8s     stack: 10705
+  [  BB]  gen_median_02         cards: Ts Th     stack: 15327
+  [  MP]  gen_median_06         cards: As 3h     stack: 10420
+  [  MP]  gen_upper_04          cards: 5d 3s     stack: 10022
+
+  --- preflop ---
+  >> leading: gen_median_02 (Pair)
+  gen_upper_07          small blind     50
+  gen_median_02         big blind       100
+  gen_median_06         raise           to 200
+  gen_upper_04          fold          
+  bots                  fold          
+  gen_lower_01          fold          
+  gen_upper_07          fold          
+  gen_median_02         raise           to 600
+  gen_median_06         fold          
+
+  >> UNCONTESTED
+     gen_median_02 wins 850 (main pot)
+
+  (if played to river: [ 9c Qd 9d 5s 3c ])
+     gen_median_02         Ts Th     Two Pair ** would win
+     gen_upper_04          5d 3s     Two Pair
+     gen_median_06         As 3h     Two Pair
+     gen_lower_01          4s 3d     Two Pair
+     gen_upper_07          Js 8s     Pair
+     bots                  Jc 2d     Pair <<<
+
+  Stacks after hand:
+    bots                     9700  (+0) <<<
+    gen_lower_01             3826  (+0)
+    gen_upper_07            10655  (-50)
+    gen_median_02           15577  (+250)
+    gen_median_06           10220  (-200)
+    gen_upper_04            10022  (+0)
+
+============================================================
+HAND #21
+------------------------------------------------------------
+  [  MP]  bots                  cards: 9h 9d     stack: 9700 <<<
+  [  CO]  gen_lower_01          cards: Ad 4h     stack: 3826
+  [   D]  gen_upper_07          cards: 9s 2s     stack: 10655
+  [  SB]  gen_median_02         cards: 8h 4s     stack: 15577
+  [  BB]  gen_median_06         cards: Jh Kd     stack: 10220
+  [  MP]  gen_upper_04          cards: 5h 4d     stack: 10022
+
+  --- preflop ---
+  >> leading: bots (Pair) <<<
+  gen_median_02         small blind     50
+  gen_median_06         big blind       100
+  gen_upper_04          fold          
+  bots                  raise           to 300
+  gen_lower_01          fold          
+  gen_upper_07          fold          
+  gen_median_02         fold          
+  gen_median_06         call            200
+
+  --- flop ---  [ Th 8s Kc ]
+  >> leading: gen_median_06 (Pair)
+  gen_median_06         raise           to 390
+  bots                  call            390
+
+  --- turn ---  [ Th 8s Kc 7d ]
+  >> leading: gen_median_06 (Pair)
+  gen_median_06         raise           to 858
+  bots                  call            858
+
+  --- river ---  [ Th 8s Kc 7d 2d ]
+  >> leading: gen_median_06 (Pair)
+  gen_median_06         raise           to 2139
+  bots                  call            2139
+
+  >> SHOWDOWN
+     bots                  9h 9d     Pair
+     gen_median_06         Jh Kd     Pair
+     gen_median_06 wins 150 (main pot)
+     gen_median_06 wins 7274 (side pot)
+
+  Stacks after hand:
+    bots                     6013  (-3687) <<<
+    gen_lower_01             3826  (+0)
+    gen_upper_07            10655  (+0)
+    gen_median_02           15527  (-50)
+    gen_median_06           13957  (+3737)
+    gen_upper_04            10022  (+0)
+
+============================================================
+HAND #22
+------------------------------------------------------------
+  [  MP]  bots                  cards: 8s Qh     stack: 6013 <<<
+  [  MP]  gen_lower_01          cards: 4h Qd     stack: 3826
+  [  CO]  gen_upper_07          cards: Td 2h     stack: 10655
+  [   D]  gen_median_02         cards: 5c 6c     stack: 15527
+  [  SB]  gen_median_06         cards: 6d 6h     stack: 13957
+  [  BB]  gen_upper_04          cards: 3h Kh     stack: 10022
+
+  --- preflop ---
+  >> leading: gen_median_06 (Pair)
+  gen_median_06         small blind     50
+  gen_upper_04          big blind       100
+  bots                  fold          
+  gen_lower_01          fold          
+  gen_upper_07          fold          
+  gen_median_02         fold          
+  gen_median_06         raise           to 300
+  gen_upper_04          fold          
+
+  >> UNCONTESTED
+     gen_median_06 wins 400 (main pot)
+
+  (if played to river: [ Ad Ah 7h Ac Tc ])
+     gen_upper_07          Td 2h     Full House ** would win
+     gen_median_06         6d 6h     Full House
+     gen_upper_04          3h Kh     Trips
+     bots                  8s Qh     Trips <<<
+     gen_lower_01          4h Qd     Trips
+     gen_median_02         5c 6c     Trips
+
+  Stacks after hand:
+    bots                     6013  (+0) <<<
+    gen_lower_01             3826  (+0)
+    gen_upper_07            10655  (+0)
+    gen_median_02           15527  (+0)
+    gen_median_06           14057  (+100)
+    gen_upper_04             9922  (-100)
+
+============================================================
+HAND #23
+------------------------------------------------------------
+  [  BB]  bots                  cards: 7h 5s     stack: 6013 <<<
+  [  MP]  gen_lower_01          cards: Jc 5h     stack: 3826
+  [  MP]  gen_upper_07          cards: Kd 4c     stack: 10655
+  [  CO]  gen_median_02         cards: Qd Ts     stack: 15527
+  [   D]  gen_median_06         cards: 2s Qh     stack: 14057
+  [  SB]  gen_upper_04          cards: 4d 9h     stack: 9922
+
+  --- preflop ---
+  >> leading: gen_upper_07 (High Card)
+  gen_upper_04          small blind     50
+  bots                  big blind       100
+  gen_lower_01          fold          
+  gen_upper_07          fold          
+  gen_median_02         raise           to 200
+  gen_median_06         fold          
+  gen_upper_04          fold          
+  bots                  call            100
+
+  --- flop ---  [ Tc Ad 6h ]
+  >> leading: gen_median_02 (Pair)
+  bots                  check         
+  gen_median_02         raise           to 247
+  bots                  fold          
+
+  >> UNCONTESTED
+     gen_median_02 wins 697 (main pot)
+
+  (if played to river: [ Tc Ad 6h 5c Ac ])
+     gen_median_02         Qd Ts     Two Pair ** would win
+     gen_lower_01          Jc 5h     Two Pair
+     bots                  7h 5s     Two Pair <<<
+     gen_upper_07          Kd 4c     Pair
+     gen_median_06         2s Qh     Pair
+     gen_upper_04          4d 9h     Pair
+
+  Stacks after hand:
+    bots                     5813  (-200) <<<
+    gen_lower_01             3826  (+0)
+    gen_upper_07            10655  (+0)
+    gen_median_02           15777  (+250)
+    gen_median_06           14057  (+0)
+    gen_upper_04             9872  (-50)
+
+============================================================
+HAND #24
+------------------------------------------------------------
+  [  SB]  bots                  cards: Kh 2s     stack: 5813 <<<
+  [  BB]  gen_lower_01          cards: Jd Kc     stack: 3826
+  [  MP]  gen_upper_07          cards: Td Tc     stack: 10655
+  [  MP]  gen_median_02         cards: Qd Ac     stack: 15777
+  [  CO]  gen_median_06         cards: 2d 7d     stack: 14057
+  [   D]  gen_upper_04          cards: 4c 8h     stack: 9872
+
+  --- preflop ---
+  >> leading: gen_upper_07 (Pair)
+  bots                  small blind     50
+  gen_lower_01          big blind       100
+  gen_upper_07          raise           to 220
+  gen_median_02         call            220
+  gen_median_06         fold          
+  gen_upper_04          fold          
+  bots                  fold          
+  gen_lower_01          call            120
+
+  --- flop ---  [ 8d Qh Jc ]
+  >> leading: gen_median_02 (Pair)
+  gen_lower_01          raise           to 390
+  gen_upper_07          call            390
+  gen_median_02         call            390
+
+  --- turn ---  [ 8d Qh Jc 5s ]
+  >> leading: gen_median_02 (Pair)
+  gen_lower_01          raise           to 1034
+  gen_upper_07          call            1034
+  gen_median_02         call            1034
+
+  --- river ---  [ 8d Qh Jc 5s 7s ]
+  >> leading: gen_median_02 (Pair)
+  gen_lower_01          ALL IN        
+  gen_upper_07          call            2182
+  gen_median_02         call            2182
+
+  >> SHOWDOWN
+     gen_lower_01          Jd Kc     Pair
+     gen_upper_07          Td Tc     Pair
+     gen_median_02         Qd Ac     Pair
+     gen_median_02 wins 200 (main pot)
+     gen_median_02 wins 11328 (side pot)
+
+  Stacks after hand:
+    bots                     5763  (-50) <<<
+    gen_lower_01                0  (-3826)
+    gen_upper_07             6829  (-3826)
+    gen_median_02           23479  (+7702)
+    gen_median_06           14057  (+0)
+    gen_upper_04             9872  (+0)
+
+============================================================
+HAND #25
+------------------------------------------------------------
+  [  SB]  bots                  cards: Th As     stack: 5763 <<<
+  [  BB]  gen_upper_07          cards: Qd 4h     stack: 6829
+  [  MP]  gen_median_02         cards: 7h 8d     stack: 23479
+  [  CO]  gen_median_06         cards: 3d 3s     stack: 14057
+  [   D]  gen_upper_04          cards: Ad Js     stack: 9872
+
+  --- preflop ---
+  >> leading: gen_median_06 (Pair)
+  bots                  small blind     50
+  gen_upper_07          big blind       100
+  gen_median_02         fold          
+  gen_median_06         raise           to 200
+  gen_upper_04          call            200
+  bots                  fold          
+  gen_upper_07          fold          
+
+  --- flop ---  [ Ts Qh 3h ]
+  >> leading: gen_median_06 (Trips)
+  gen_median_06         raise           to 396
+  gen_upper_04          fold          
+
+  >> UNCONTESTED
+     gen_median_06 wins 946 (main pot)
+
+  (if played to river: [ Ts Qh 3h Jc 9h ])
+     gen_median_02         7h 8d     Straight ** would win
+     gen_median_06         3d 3s     Trips
+     gen_upper_07          Qd 4h     Pair
+     gen_upper_04          Ad Js     Pair
+     bots                  Th As     Pair <<<
+
+  Stacks after hand:
+    bots                     5713  (-50) <<<
+    gen_upper_07             6729  (-100)
+    gen_median_02           23479  (+0)
+    gen_median_06           14407  (+350)
+    gen_upper_04             9672  (-200)
+
+============================================================
+HAND #26
+------------------------------------------------------------
+  [   D]  bots                  cards: 3s Th     stack: 5713 <<<
+  [  SB]  gen_upper_07          cards: 2s Js     stack: 6729
+  [  BB]  gen_median_02         cards: 2d 8s     stack: 23479
+  [  MP]  gen_median_06         cards: Ks Qc     stack: 14407
+  [  CO]  gen_upper_04          cards: 6h Jd     stack: 9672
+
+  --- preflop ---
+  >> leading: gen_median_06 (High Card)
+  gen_upper_07          small blind     50
+  gen_median_02         big blind       100
+  gen_median_06         raise           to 250
+  gen_upper_04          fold          
+  bots                  fold          
+  gen_upper_07          fold          
+  gen_median_02         fold          
+
+  >> UNCONTESTED
+     gen_median_06 wins 400 (main pot)
+
+  (if played to river: [ 3d 9s 7c 3h 4h ])
+     bots                  3s Th     Trips ** would win <<<
+     gen_median_06         Ks Qc     Pair
+     gen_upper_07          2s Js     Pair
+     gen_upper_04          6h Jd     Pair
+     gen_median_02         2d 8s     Pair
+
+  Stacks after hand:
+    bots                     5713  (+0) <<<
+    gen_upper_07             6679  (-50)
+    gen_median_02           23379  (-100)
+    gen_median_06           14557  (+150)
+    gen_upper_04             9672  (+0)
+
+============================================================
+HAND #27
+------------------------------------------------------------
+  [  CO]  bots                  cards: 2d 2c     stack: 5713 <<<
+  [   D]  gen_upper_07          cards: 5h 5d     stack: 6679
+  [  SB]  gen_median_02         cards: Kh 6d     stack: 23379
+  [  BB]  gen_median_06         cards: 9d 7d     stack: 14557
+  [  MP]  gen_upper_04          cards: 5s 9s     stack: 9672
+
+  --- preflop ---
+  >> leading: gen_upper_07 (Pair)
+  gen_median_02         small blind     50
+  gen_median_06         big blind       100
+  gen_upper_04          raise           to 220
+  bots                  fold          
+  gen_upper_07          call            220
+  gen_median_02         fold          
+  gen_median_06         fold          
+
+  --- flop ---  [ Tc 6h Jd ]
+  >> leading: gen_upper_07 (Pair)
+  gen_upper_04          check         
+  gen_upper_07          check         
+
+  --- turn ---  [ Tc 6h Jd 6c ]
+  >> leading: gen_upper_07 (Two Pair)
+  gen_upper_04          raise           to 206
+  gen_upper_07          call            206
+
+  --- river ---  [ Tc 6h Jd 6c Qc ]
+  >> leading: gen_upper_07 (Two Pair)
+  gen_upper_04          raise           to 801
+  gen_upper_07          call            801
+
+  >> SHOWDOWN
+     gen_upper_07          5h 5d     Two Pair
+     gen_upper_04          5s 9s     Pair
+     gen_upper_07 wins 200 (main pot)
+     gen_upper_07 wins 150 (side pot)
+     gen_upper_07 wins 2254 (side pot)
+
+  Stacks after hand:
+    bots                     5713  (+0) <<<
+    gen_upper_07             8056  (+1377)
+    gen_median_02           23329  (-50)
+    gen_median_06           14457  (-100)
+    gen_upper_04             8445  (-1227)
+
+============================================================
+HAND #28
+------------------------------------------------------------
+  [  MP]  bots                  cards: 2h 8h     stack: 5713 <<<
+  [  CO]  gen_upper_07          cards: Qd 3d     stack: 8056
+  [   D]  gen_median_02         cards: Jc Jh     stack: 23329
+  [  SB]  gen_median_06         cards: 5s 4s     stack: 14457
+  [  BB]  gen_upper_04          cards: Tc Ks     stack: 8445
+
+  --- preflop ---
+  >> leading: gen_median_02 (Pair)
+  gen_median_06         small blind     50
+  gen_upper_04          big blind       100
+  bots                  fold          
+  gen_upper_07          fold          
+  gen_median_02         raise           to 200
+  gen_median_06         fold          
+  gen_upper_04          call            100
+
+  --- flop ---  [ 5h 4h 4d ]
+  >> leading: gen_median_02 (Two Pair)
+  gen_upper_04          check         
+  gen_median_02         raise           to 247
+  gen_upper_04          fold          
+
+  >> UNCONTESTED
+     gen_median_02 wins 697 (main pot)
+
+  (if played to river: [ 5h 4h 4d 9h Ts ])
+     gen_median_06         5s 4s     Full House ** would win
+     bots                  2h 8h     Flush <<<
+     gen_median_02         Jc Jh     Two Pair
+     gen_upper_04          Tc Ks     Two Pair
+     gen_upper_07          Qd 3d     Pair
+
+  Stacks after hand:
+    bots                     5713  (+0) <<<
+    gen_upper_07             8056  (+0)
+    gen_median_02           23579  (+250)
+    gen_median_06           14407  (-50)
+    gen_upper_04             8245  (-200)
+
+============================================================
+HAND #29
+------------------------------------------------------------
+  [  BB]  bots                  cards: 5s Jh     stack: 5713 <<<
+  [  MP]  gen_upper_07          cards: Qd Td     stack: 8056
+  [  CO]  gen_median_02         cards: Qs 8s     stack: 23579
+  [   D]  gen_median_06         cards: 2c 7c     stack: 14407
+  [  SB]  gen_upper_04          cards: 3h 5c     stack: 8245
+
+  --- preflop ---
+  >> leading: gen_upper_07 (High Card)
+  gen_upper_04          small blind     50
+  bots                  big blind       100
+  gen_upper_07          raise           to 220
+  gen_median_02         fold          
+  gen_median_06         fold          
+  gen_upper_04          fold          
+  bots                  call            120
+
+  --- flop ---  [ 4c 4s Kd ]
+  >> leading: gen_upper_07 (Pair)
+  bots                  check         
+  gen_upper_07          raise           to 161
+  bots                  call            161
+
+  --- turn ---  [ 4c 4s Kd 6c ]
+  >> leading: gen_upper_07 (Pair)
+  bots                  check         
+  gen_upper_07          check         
+
+  --- river ---  [ 4c 4s Kd 6c 8c ]
+  >> leading: gen_upper_07 (Pair)
+  bots                  check         
+  gen_upper_07          check         
+
+  >> SHOWDOWN
+     bots                  5s Jh     Pair
+     gen_upper_07          Qd Td     Pair
+     gen_upper_07 wins 150 (main pot)
+     gen_upper_07 wins 662 (side pot)
+
+  Stacks after hand:
+    bots                     5332  (-381) <<<
+    gen_upper_07             8487  (+431)
+    gen_median_02           23579  (+0)
+    gen_median_06           14407  (+0)
+    gen_upper_04             8195  (-50)
+
+============================================================
+HAND #30
+------------------------------------------------------------
+  [  SB]  bots                  cards: 7s 2d     stack: 5332 <<<
+  [  BB]  gen_upper_07          cards: 6h 5s     stack: 8487
+  [  MP]  gen_median_02         cards: 6s 9h     stack: 23579
+  [  CO]  gen_median_06         cards: Qc 7d     stack: 14407
+  [   D]  gen_upper_04          cards: 5h 8s     stack: 8195
+
+  --- preflop ---
+  >> leading: gen_median_06 (High Card)
+  bots                  small blind     50
+  gen_upper_07          big blind       100
+  gen_median_02         fold          
+  gen_median_06         fold          
+  gen_upper_04          fold          
+  bots                  raise           to 200
+  gen_upper_07          fold          
+
+  >> UNCONTESTED
+     bots wins 300 (main pot)
+
+  (if played to river: [ Kc 8c 9d Jh 3d ])
+     gen_median_02         6s 9h     Pair ** would win
+     gen_upper_04          5h 8s     Pair
+     gen_median_06         Qc 7d     High Card
+     bots                  7s 2d     High Card <<<
+     gen_upper_07          6h 5s     High Card
+
+  Stacks after hand:
+    bots                     5432  (+100) <<<
+    gen_upper_07             8387  (-100)
+    gen_median_02           23579  (+0)
+    gen_median_06           14407  (+0)
+    gen_upper_04             8195  (+0)
+
+============================================================
+HAND #31
+------------------------------------------------------------
+  [   D]  bots                  cards: 9s 3s     stack: 5432 <<<
+  [  SB]  gen_upper_07          cards: 5h Td     stack: 8387
+  [  BB]  gen_median_02         cards: As Tc     stack: 23579
+  [  MP]  gen_median_06         cards: Jh 3d     stack: 14407
+  [  CO]  gen_upper_04          cards: Kd 3c     stack: 8195
+
+  --- preflop ---
+  >> leading: gen_median_02 (High Card)
+  gen_upper_07          small blind     50
+  gen_median_02         big blind       100
+  gen_median_06         fold          
+  gen_upper_04          fold          
+  bots                  fold          
+  gen_upper_07          call            50
+  gen_median_02         raise           to 300
+  gen_upper_07          fold          
+
+  >> UNCONTESTED
+     gen_median_02 wins 400 (main pot)
+
+  (if played to river: [ 3h Jd Ad 5c Jc ])
+     gen_median_06         Jh 3d     Full House ** would win
+     gen_median_02         As Tc     Two Pair
+     gen_upper_07          5h Td     Two Pair
+     bots                  9s 3s     Two Pair <<<
+     gen_upper_04          Kd 3c     Two Pair
+
+  Stacks after hand:
+    bots                     5432  (+0) <<<
+    gen_upper_07             8287  (-100)
+    gen_median_02           23679  (+100)
+    gen_median_06           14407  (+0)
+    gen_upper_04             8195  (+0)
+
+============================================================
+HAND #32
+------------------------------------------------------------
+  [  CO]  bots                  cards: As Qs     stack: 5432 <<<
+  [   D]  gen_upper_07          cards: Qd Kh     stack: 8287
+  [  SB]  gen_median_02         cards: 4s Td     stack: 23679
+  [  BB]  gen_median_06         cards: Ah 4c     stack: 14407
+  [  MP]  gen_upper_04          cards: 8d Ks     stack: 8195
+
+  --- preflop ---
+  >> leading: bots (High Card) <<<
+  gen_median_02         small blind     50
+  gen_median_06         big blind       100
+  gen_upper_04          fold          
+  bots                  raise           to 300
+  gen_upper_07          call            300
+  gen_median_02         fold          
+  gen_median_06         fold          
+
+  --- flop ---  [ Kc 5h 2h ]
+  >> leading: gen_upper_07 (Pair)
+  bots                  check         
+  gen_upper_07          check         
+
+  --- turn ---  [ Kc 5h 2h 3c ]
+  >> leading: gen_upper_07 (Pair)
+  bots                  check         
+  gen_upper_07          raise           to 487
+  bots                  call            487
+
+  --- river ---  [ Kc 5h 2h 3c 5d ]
+  >> leading: gen_upper_07 (Two Pair)
+  bots                  check         
+  gen_upper_07          raise           to 1293
+  bots                  call            1293
+
+  >> SHOWDOWN
+     bots                  As Qs     Pair
+     gen_upper_07          Qd Kh     Two Pair
+     gen_upper_07 wins 200 (main pot)
+     gen_upper_07 wins 150 (side pot)
+     gen_upper_07 wins 3960 (side pot)
+
+  Stacks after hand:
+    bots                     3352  (-2080) <<<
+    gen_upper_07            10517  (+2230)
+    gen_median_02           23629  (-50)
+    gen_median_06           14307  (-100)
+    gen_upper_04             8195  (+0)
+
+============================================================
+HAND #33
+------------------------------------------------------------
+  [  MP]  bots                  cards: 3c Kh     stack: 3352 <<<
+  [  CO]  gen_upper_07          cards: 9d As     stack: 10517
+  [   D]  gen_median_02         cards: 2d Js     stack: 23629
+  [  SB]  gen_median_06         cards: 2h 9s     stack: 14307
+  [  BB]  gen_upper_04          cards: Qd 9c     stack: 8195
+
+  --- preflop ---
+  >> leading: gen_upper_07 (High Card)
+  gen_median_06         small blind     50
+  gen_upper_04          big blind       100
+  bots                  fold          
+  gen_upper_07          fold          
+  gen_median_02         fold          
+  gen_median_06         call            50
+  gen_upper_04          raise           to 320
+  gen_median_06         fold          
+
+  >> UNCONTESTED
+     gen_upper_04 wins 420 (main pot)
+
+  (if played to river: [ Tc Ts 7s 5d Kd ])
+     bots                  3c Kh     Two Pair ** would win <<<
+     gen_upper_07          9d As     Pair
+     gen_upper_04          Qd 9c     Pair
+     gen_median_02         2d Js     Pair
+     gen_median_06         2h 9s     Pair
+
+  Stacks after hand:
+    bots                     3352  (+0) <<<
+    gen_upper_07            10517  (+0)
+    gen_median_02           23629  (+0)
+    gen_median_06           14207  (-100)
+    gen_upper_04             8295  (+100)
+
+============================================================
+HAND #34
+------------------------------------------------------------
+  [  BB]  bots                  cards: 7h 4c     stack: 3352 <<<
+  [  MP]  gen_upper_07          cards: 7s Kc     stack: 10517
+  [  CO]  gen_median_02         cards: Td 5s     stack: 23629
+  [   D]  gen_median_06         cards: 5c 8d     stack: 14207
+  [  SB]  gen_upper_04          cards: Jc 7d     stack: 8295
+
+  --- preflop ---
+  >> leading: gen_upper_07 (High Card)
+  gen_upper_04          small blind     50
+  bots                  big blind       100
+  gen_upper_07          fold          
+  gen_median_02         fold          
+  gen_median_06         fold          
+  gen_upper_04          raise           to 270
+  bots                  fold          
+
+  >> UNCONTESTED
+     gen_upper_04 wins 370 (main pot)
+
+  (if played to river: [ Th 6s Ad Tc Qh ])
+     gen_median_02         Td 5s     Trips ** would win
+     gen_upper_07          7s Kc     Pair
+     gen_upper_04          Jc 7d     Pair
+     gen_median_06         5c 8d     Pair
+     bots                  7h 4c     Pair <<<
+
+  Stacks after hand:
+    bots                     3252  (-100) <<<
+    gen_upper_07            10517  (+0)
+    gen_median_02           23629  (+0)
+    gen_median_06           14207  (+0)
+    gen_upper_04             8395  (+100)
+
+============================================================
+HAND #35
+------------------------------------------------------------
+  [  SB]  bots                  cards: As 7d     stack: 3252 <<<
+  [  BB]  gen_upper_07          cards: 4s 5s     stack: 10517
+  [  MP]  gen_median_02         cards: 8h 2d     stack: 23629
+  [  CO]  gen_median_06         cards: 7h 8s     stack: 14207
+  [   D]  gen_upper_04          cards: 6c 3d     stack: 8395
+
+  --- preflop ---
+  >> leading: bots (High Card) <<<
+  bots                  small blind     50
+  gen_upper_07          big blind       100
+  gen_median_02         fold          
+  gen_median_06         fold          
+  gen_upper_04          fold          
+  bots                  raise           to 200
+  gen_upper_07          raise           to 600
+  bots                  fold          
+
+  >> UNCONTESTED
+     gen_upper_07 wins 800 (main pot)
+
+  (if played to river: [ Kh 6s 9h Ad Qd ])
+     bots                  As 7d     Pair ** would win <<<
+     gen_upper_04          6c 3d     Pair
+     gen_median_02         8h 2d     High Card
+     gen_median_06         7h 8s     High Card
+     gen_upper_07          4s 5s     High Card
+
+  Stacks after hand:
+    bots                     3052  (-200) <<<
+    gen_upper_07            10717  (+200)
+    gen_median_02           23629  (+0)
+    gen_median_06           14207  (+0)
+    gen_upper_04             8395  (+0)
+
+============================================================
+HAND #36
+------------------------------------------------------------
+  [   D]  bots                  cards: 7c 6c     stack: 3052 <<<
+  [  SB]  gen_upper_07          cards: Jh Jd     stack: 10717
+  [  BB]  gen_median_02         cards: 4s Ac     stack: 23629
+  [  MP]  gen_median_06         cards: 3d 6s     stack: 14207
+  [  CO]  gen_upper_04          cards: 7s 5d     stack: 8395
+
+  --- preflop ---
+  >> leading: gen_upper_07 (Pair)
+  gen_upper_07          small blind     50
+  gen_median_02         big blind       100
+  gen_median_06         fold          
+  gen_upper_04          fold          
+  bots                  fold          
+  gen_upper_07          raise           to 250
+  gen_median_02         fold          
+
+  >> UNCONTESTED
+     gen_upper_07 wins 350 (main pot)
+
+  (if played to river: [ Kh Tc 9d 9c Kd ])
+     gen_upper_07          Jh Jd     Two Pair ** would win
+     gen_median_02         4s Ac     Two Pair
+     bots                  7c 6c     Two Pair <<<
+     gen_median_06         3d 6s     Two Pair
+     gen_upper_04          7s 5d     Two Pair
+
+  Stacks after hand:
+    bots                     3052  (+0) <<<
+    gen_upper_07            10817  (+100)
+    gen_median_02           23529  (-100)
+    gen_median_06           14207  (+0)
+    gen_upper_04             8395  (+0)
+
+============================================================
+FINAL RESULTS
+============================================================
+  bots                     3052  (-6948) <<<
+  gen_lower_01                0  (-10000)
+  gen_upper_07            10817  (+817)
+  gen_median_02           23529  (+13529)
+  gen_median_06           14207  (+4207)
+  gen_upper_04             8395  (-1605)

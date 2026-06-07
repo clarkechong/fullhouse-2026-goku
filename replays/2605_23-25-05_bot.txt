@@ -1,0 +1,310 @@
+Match: bots vs mathematician
+Hands: 10 | Seed: 99
+Starting stacks: 10000
+
+============================================================
+HAND #1
+------------------------------------------------------------
+  [D/SB]  bots                  cards: As 5d     stack: 10000 <<<
+  [  BB]  mathematician         cards: 2s Ad     stack: 10000
+
+  --- preflop ---
+  >> leading: bots (High Card) <<<
+  bots                  small blind     50
+  mathematician         big blind       100
+  bots                  fold          
+
+  >> UNCONTESTED
+     mathematician wins 150 (main pot)
+
+  (if played to river: [ 8c Ks 4h Qc 5c ])
+     bots                  As 5d     Pair ** would win <<<
+     mathematician         2s Ad     High Card
+
+  Stacks after hand:
+    bots                     9950  (-50) <<<
+    mathematician           10050  (+50)
+
+============================================================
+HAND #2
+------------------------------------------------------------
+  [  BB]  bots                  cards: As 8c     stack: 9950 <<<
+  [D/SB]  mathematician         cards: 5c 2h     stack: 10050
+
+  --- preflop ---
+  >> leading: bots (High Card) <<<
+  mathematician         small blind     50
+  bots                  big blind       100
+  mathematician         call            50
+  bots                  check         
+
+  --- flop ---  [ 4s 9h 6h ]
+  >> leading: bots (High Card) <<<
+  bots                  check         
+  mathematician         check         
+
+  --- turn ---  [ 4s 9h 6h 8s ]
+  >> leading: bots (Pair) <<<
+  bots                  check         
+  mathematician         check         
+
+  --- river ---  [ 4s 9h 6h 8s Kc ]
+  >> leading: bots (Pair) <<<
+  bots                  check         
+  mathematician         check         
+
+  >> SHOWDOWN
+     bots                  As 8c     Pair
+     mathematician         5c 2h     High Card
+     bots wins 200 (main pot)
+
+  Stacks after hand:
+    bots                    10050  (+100) <<<
+    mathematician            9950  (-100)
+
+============================================================
+HAND #3
+------------------------------------------------------------
+  [D/SB]  bots                  cards: 9h 6c     stack: 10050 <<<
+  [  BB]  mathematician         cards: Jh 2s     stack: 9950
+
+  --- preflop ---
+  >> leading: mathematician (High Card)
+  bots                  small blind     50
+  mathematician         big blind       100
+  bots                  fold          
+
+  >> UNCONTESTED
+     mathematician wins 150 (main pot)
+
+  (if played to river: [ Ts 8h 9d Ks 7c ])
+     mathematician         Jh 2s     Straight ** would win
+     bots                  9h 6c     Straight <<<
+
+  Stacks after hand:
+    bots                    10000  (-50) <<<
+    mathematician           10000  (+50)
+
+============================================================
+HAND #4
+------------------------------------------------------------
+  [  BB]  bots                  cards: Td 4c     stack: 10000 <<<
+  [D/SB]  mathematician         cards: Ac 7h     stack: 10000
+
+  --- preflop ---
+  >> leading: mathematician (High Card)
+  mathematician         small blind     50
+  bots                  big blind       100
+  mathematician         call            50
+  bots                  check         
+
+  --- flop ---  [ 9h 9d Jh ]
+  >> leading: mathematician (Pair)
+  bots                  check         
+  mathematician         check         
+
+  --- turn ---  [ 9h 9d Jh 6d ]
+  >> leading: mathematician (Pair)
+  bots                  check         
+  mathematician         check         
+
+  --- river ---  [ 9h 9d Jh 6d 5c ]
+  >> leading: mathematician (Pair)
+  bots                  check         
+  mathematician         check         
+
+  >> SHOWDOWN
+     bots                  Td 4c     Pair
+     mathematician         Ac 7h     Pair
+     mathematician wins 200 (main pot)
+
+  Stacks after hand:
+    bots                     9900  (-100) <<<
+    mathematician           10100  (+100)
+
+============================================================
+HAND #5
+------------------------------------------------------------
+  [D/SB]  bots                  cards: 6d 3d     stack: 9900 <<<
+  [  BB]  mathematician         cards: 8s 4h     stack: 10100
+
+  --- preflop ---
+  >> leading: mathematician (High Card)
+  bots                  small blind     50
+  mathematician         big blind       100
+  bots                  fold          
+
+  >> UNCONTESTED
+     mathematician wins 150 (main pot)
+
+  (if played to river: [ 7h 2h Ah 8c Jd ])
+     mathematician         8s 4h     Pair ** would win
+     bots                  6d 3d     High Card <<<
+
+  Stacks after hand:
+    bots                     9850  (-50) <<<
+    mathematician           10150  (+50)
+
+============================================================
+HAND #6
+------------------------------------------------------------
+  [  BB]  bots                  cards: Qc Ts     stack: 9850 <<<
+  [D/SB]  mathematician         cards: Jd 9c     stack: 10150
+
+  --- preflop ---
+  >> leading: bots (High Card) <<<
+  mathematician         small blind     50
+  bots                  big blind       100
+  mathematician         call            50
+  bots                  check         
+
+  --- flop ---  [ 7c Js Jh ]
+  >> leading: mathematician (Trips)
+  bots                  check         
+  mathematician         check         
+
+  --- turn ---  [ 7c Js Jh 7d ]
+  >> leading: mathematician (Full House)
+  bots                  check         
+  mathematician         check         
+
+  --- river ---  [ 7c Js Jh 7d 9s ]
+  >> leading: mathematician (Full House)
+  bots                  check         
+  mathematician         check         
+
+  >> SHOWDOWN
+     bots                  Qc Ts     Two Pair
+     mathematician         Jd 9c     Full House
+     mathematician wins 200 (main pot)
+
+  Stacks after hand:
+    bots                     9750  (-100) <<<
+    mathematician           10250  (+100)
+
+============================================================
+HAND #7
+------------------------------------------------------------
+  [D/SB]  bots                  cards: Qd 9h     stack: 9750 <<<
+  [  BB]  mathematician         cards: 7d Ah     stack: 10250
+
+  --- preflop ---
+  >> leading: mathematician (High Card)
+  bots                  small blind     50
+  mathematician         big blind       100
+  bots                  fold          
+
+  >> UNCONTESTED
+     mathematician wins 150 (main pot)
+
+  (if played to river: [ Tc 5c Jh 8d 8c ])
+     bots                  Qd 9h     Straight ** would win <<<
+     mathematician         7d Ah     Pair
+
+  Stacks after hand:
+    bots                     9700  (-50) <<<
+    mathematician           10300  (+50)
+
+============================================================
+HAND #8
+------------------------------------------------------------
+  [  BB]  bots                  cards: Th Jh     stack: 9700 <<<
+  [D/SB]  mathematician         cards: 3h Qc     stack: 10300
+
+  --- preflop ---
+  >> leading: mathematician (High Card)
+  mathematician         small blind     50
+  bots                  big blind       100
+  mathematician         call            50
+  bots                  check         
+
+  --- flop ---  [ Js 7d Kc ]
+  >> leading: bots (Pair) <<<
+  bots                  check         
+  mathematician         check         
+
+  --- turn ---  [ Js 7d Kc Ah ]
+  >> leading: bots (Pair) <<<
+  bots                  check         
+  mathematician         check         
+
+  --- river ---  [ Js 7d Kc Ah 6c ]
+  >> leading: bots (Pair) <<<
+  bots                  check         
+  mathematician         check         
+
+  >> SHOWDOWN
+     bots                  Th Jh     Pair
+     mathematician         3h Qc     High Card
+     bots wins 200 (main pot)
+
+  Stacks after hand:
+    bots                     9800  (+100) <<<
+    mathematician           10200  (-100)
+
+============================================================
+HAND #9
+------------------------------------------------------------
+  [D/SB]  bots                  cards: 8s Js     stack: 9800 <<<
+  [  BB]  mathematician         cards: Kh 8h     stack: 10200
+
+  --- preflop ---
+  >> leading: mathematician (High Card)
+  bots                  small blind     50
+  mathematician         big blind       100
+  bots                  fold          
+
+  >> UNCONTESTED
+     mathematician wins 150 (main pot)
+
+  (if played to river: [ Ah Ac 5s 5c 4s ])
+     mathematician         Kh 8h     Two Pair ** would win
+     bots                  8s Js     Two Pair <<<
+
+  Stacks after hand:
+    bots                     9750  (-50) <<<
+    mathematician           10250  (+50)
+
+============================================================
+HAND #10
+------------------------------------------------------------
+  [  BB]  bots                  cards: Th 4d     stack: 9750 <<<
+  [D/SB]  mathematician         cards: 4c 8h     stack: 10250
+
+  --- preflop ---
+  >> leading: bots (High Card) <<<
+  mathematician         small blind     50
+  bots                  big blind       100
+  mathematician         call            50
+  bots                  check         
+
+  --- flop ---  [ 7h 4h 7s ]
+  >> leading: bots (Two Pair) <<<
+  bots                  check         
+  mathematician         check         
+
+  --- turn ---  [ 7h 4h 7s 2s ]
+  >> leading: bots (Two Pair) <<<
+  bots                  check         
+  mathematician         check         
+
+  --- river ---  [ 7h 4h 7s 2s Jh ]
+  >> tied: bots, mathematician (Two Pair)
+  bots                  check         
+  mathematician         check         
+
+  >> SHOWDOWN
+     bots                  Th 4d     Two Pair
+     mathematician         4c 8h     Two Pair
+     bots wins 100 (main pot)
+     mathematician wins 100 (main pot)
+
+  Stacks after hand:
+    bots                     9750  (+0) <<<
+    mathematician           10250  (+0)
+
+============================================================
+FINAL RESULTS
+============================================================
+  bots                     9750  (-250) <<<
+  mathematician           10250  (+250)

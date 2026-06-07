@@ -1,0 +1,252 @@
+Match: gen_upper_04 vs equity_bot, ref_bot_2, shark, mathematician, template
+Hands: 5 | Seed: 42
+Starting stacks: 10000
+
+============================================================
+HAND #1
+------------------------------------------------------------
+  [   D]  gen_upper_04          cards: Ad 6h     stack: 10000 <<<
+  [  SB]  equity_bot            cards: 8s Ks     stack: 10000
+  [  BB]  ref_bot_2             cards: 9s Ts     stack: 10000
+  [  MP]  shark                 cards: 3c Ac     stack: 10000
+  [  MP]  mathematician         cards: 7s 4c     stack: 10000
+  [  CO]  template              cards: 6d 8h     stack: 10000
+
+  --- preflop ---
+  >> leading: gen_upper_04 (High Card) <<<
+  equity_bot            small blind     50
+  ref_bot_2             big blind       100
+  shark                 fold          
+  mathematician         fold          
+  template              fold          
+  gen_upper_04          fold          
+  equity_bot            call            50
+  ref_bot_2             check         
+
+  --- flop ---  [ 7h 6s 5d ]
+  >> leading: equity_bot (High Card)
+  equity_bot            check         
+  ref_bot_2             check         
+
+  --- turn ---  [ 7h 6s 5d 7d ]
+  >> leading: equity_bot (Pair)
+  equity_bot            check         
+  ref_bot_2             check         
+
+  --- river ---  [ 7h 6s 5d 7d 2c ]
+  >> leading: equity_bot (Pair)
+  equity_bot            check         
+  ref_bot_2             check         
+
+  >> SHOWDOWN
+     equity_bot            8s Ks     Pair
+     ref_bot_2             9s Ts     Pair
+     equity_bot wins 200 (main pot)
+
+  Stacks after hand:
+    gen_upper_04            10000  (+0) <<<
+    equity_bot              10100  (+100)
+    ref_bot_2                9900  (-100)
+    shark                   10000  (+0)
+    mathematician           10000  (+0)
+    template                10000  (+0)
+
+============================================================
+HAND #2
+------------------------------------------------------------
+  [  CO]  gen_upper_04          cards: 7s 2s     stack: 10000 <<<
+  [   D]  equity_bot            cards: Td 4c     stack: 10100
+  [  SB]  ref_bot_2             cards: 4s 5h     stack: 9900
+  [  BB]  shark                 cards: Qd 6d     stack: 10000
+  [  MP]  mathematician         cards: Th Qh     stack: 10000
+  [  MP]  template              cards: 9d Kd     stack: 10000
+
+  --- preflop ---
+  >> leading: template (High Card)
+  ref_bot_2             small blind     50
+  shark                 big blind       100
+  mathematician         fold          
+  template              fold          
+  gen_upper_04          fold          
+  equity_bot            fold          
+  ref_bot_2             call            50
+  shark                 call          
+
+  --- flop ---  [ 5c 3c 2c ]
+  >> leading: ref_bot_2 (Pair)
+  ref_bot_2             check         
+  shark                 check         
+
+  --- turn ---  [ 5c 3c 2c 8c ]
+  >> leading: ref_bot_2 (Pair)
+  ref_bot_2             check         
+  shark                 check         
+
+  --- river ---  [ 5c 3c 2c 8c Jd ]
+  >> leading: ref_bot_2 (Pair)
+  ref_bot_2             check         
+  shark                 check         
+
+  >> SHOWDOWN
+     ref_bot_2             4s 5h     Pair
+     shark                 Qd 6d     High Card
+     ref_bot_2 wins 200 (main pot)
+
+  Stacks after hand:
+    gen_upper_04            10000  (+0) <<<
+    equity_bot              10100  (+0)
+    ref_bot_2               10000  (+100)
+    shark                    9900  (-100)
+    mathematician           10000  (+0)
+    template                10000  (+0)
+
+============================================================
+HAND #3
+------------------------------------------------------------
+  [  MP]  gen_upper_04          cards: 4h Jd     stack: 10000 <<<
+  [  CO]  equity_bot            cards: 8h Tc     stack: 10100
+  [   D]  ref_bot_2             cards: 3h 7h     stack: 10000
+  [  SB]  shark                 cards: 6d 4s     stack: 9900
+  [  BB]  mathematician         cards: 8s Ts     stack: 10000
+  [  MP]  template              cards: 8c 3d     stack: 10000
+
+  --- preflop ---
+  >> leading: gen_upper_04 (High Card) <<<
+  shark                 small blind     50
+  mathematician         big blind       100
+  template              fold          
+  gen_upper_04          fold          
+  equity_bot            fold          
+  ref_bot_2             fold          
+  shark                 fold          
+
+  >> UNCONTESTED
+     mathematician wins 150 (main pot)
+
+  (if played to river: [ Jc Qd 8d 4d Kc ])
+     gen_upper_04          4h Jd     Two Pair ** would win <<<
+     equity_bot            8h Tc     Pair
+     mathematician         8s Ts     Pair
+     template              8c 3d     Pair
+     shark                 6d 4s     Pair
+     ref_bot_2             3h 7h     High Card
+
+  Stacks after hand:
+    gen_upper_04            10000  (+0) <<<
+    equity_bot              10100  (+0)
+    ref_bot_2               10000  (+0)
+    shark                    9850  (-50)
+    mathematician           10050  (+50)
+    template                10000  (+0)
+
+============================================================
+HAND #4
+------------------------------------------------------------
+  [  MP]  gen_upper_04          cards: Ac 4s     stack: 10000 <<<
+  [  MP]  equity_bot            cards: 3d 8s     stack: 10100
+  [  CO]  ref_bot_2             cards: 6d Th     stack: 10000
+  [   D]  shark                 cards: 4d Qd     stack: 9850
+  [  SB]  mathematician         cards: Tc Ad     stack: 10050
+  [  BB]  template              cards: 8d 4c     stack: 10000
+
+  --- preflop ---
+  >> leading: mathematician (High Card)
+  mathematician         small blind     50
+  template              big blind       100
+  gen_upper_04          fold          
+  equity_bot            fold          
+  ref_bot_2             fold          
+  shark                 fold          
+  mathematician         call            50
+  template              check         
+
+  --- flop ---  [ 3c 5h 9c ]
+  >> leading: mathematician (High Card)
+  mathematician         check         
+  template              check         
+
+  --- turn ---  [ 3c 5h 9c 9h ]
+  >> leading: mathematician (Pair)
+  mathematician         check         
+  template              check         
+
+  --- river ---  [ 3c 5h 9c 9h 7c ]
+  >> leading: mathematician (Pair)
+  mathematician         check         
+  template              check         
+
+  >> SHOWDOWN
+     mathematician         Tc Ad     Pair
+     template              8d 4c     Pair
+     mathematician wins 200 (main pot)
+
+  Stacks after hand:
+    gen_upper_04            10000  (+0) <<<
+    equity_bot              10100  (+0)
+    ref_bot_2               10000  (+0)
+    shark                    9850  (+0)
+    mathematician           10150  (+100)
+    template                 9900  (-100)
+
+============================================================
+HAND #5
+------------------------------------------------------------
+  [  BB]  gen_upper_04          cards: 7d 7c     stack: 10000 <<<
+  [  MP]  equity_bot            cards: 9h 9s     stack: 10100
+  [  MP]  ref_bot_2             cards: 3s 3d     stack: 10000
+  [  CO]  shark                 cards: 9d 4d     stack: 9850
+  [   D]  mathematician         cards: Ts 2d     stack: 10150
+  [  SB]  template              cards: Qs 2s     stack: 9900
+
+  --- preflop ---
+  >> leading: equity_bot (Pair)
+  template              small blind     50
+  gen_upper_04          big blind       100
+  equity_bot            call            100
+  ref_bot_2             fold          
+  shark                 fold          
+  mathematician         fold          
+  template              call            50
+  gen_upper_04          raise           to 330
+  equity_bot            call            230
+  template              fold          
+
+  --- flop ---  [ Jd Ks 6c ]
+  >> leading: equity_bot (Pair)
+  gen_upper_04          raise           to 418
+  equity_bot            call            418
+
+  --- turn ---  [ Jd Ks 6c 6d ]
+  >> leading: equity_bot (Two Pair)
+  gen_upper_04          check         
+  equity_bot            raise           to 798
+  gen_upper_04          fold          
+
+  >> UNCONTESTED
+     equity_bot wins 2394 (main pot)
+
+  (if played to river: [ Jd Ks 6c 6d 7s ])
+     gen_upper_04          7d 7c     Full House ** would win <<<
+     equity_bot            9h 9s     Two Pair
+     ref_bot_2             3s 3d     Two Pair
+     template              Qs 2s     Pair
+     mathematician         Ts 2d     Pair
+     shark                 9d 4d     Pair
+
+  Stacks after hand:
+    gen_upper_04             9252  (-748) <<<
+    equity_bot              10948  (+848)
+    ref_bot_2               10000  (+0)
+    shark                    9850  (+0)
+    mathematician           10150  (+0)
+    template                 9800  (-100)
+
+============================================================
+FINAL RESULTS
+============================================================
+  gen_upper_04             9252  (-748) <<<
+  equity_bot              10948  (+948)
+  ref_bot_2               10000  (+0)
+  shark                    9850  (-150)
+  mathematician           10150  (+150)
+  template                 9800  (-200)

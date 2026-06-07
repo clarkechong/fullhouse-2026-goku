@@ -1,0 +1,268 @@
+Match: bots vs gen_upper_04
+Hands: 10 | Seed: 0
+Starting stacks: 10000
+
+============================================================
+HAND #1
+------------------------------------------------------------
+  [D/SB]  bots                  cards: 9s 5s     stack: 10000 <<<
+  [  BB]  gen_upper_04          cards: Kh Qh     stack: 10000
+
+  --- preflop ---
+  >> leading: gen_upper_04 (High Card)
+  bots                  small blind     50
+  gen_upper_04          big blind       100
+  bots                  call            50
+  gen_upper_04          raise           to 320
+  bots                  fold          
+
+  >> UNCONTESTED
+     gen_upper_04 wins 420 (main pot)
+
+  (if played to river: [ Jd 3c 3h Js 2h ])
+     gen_upper_04          Kh Qh     Two Pair ** would win
+     bots                  9s 5s     Two Pair <<<
+
+  Stacks after hand:
+    bots                     9900  (-100) <<<
+    gen_upper_04            10100  (+100)
+
+============================================================
+HAND #2
+------------------------------------------------------------
+  [  BB]  bots                  cards: Ah 4h     stack: 9900 <<<
+  [D/SB]  gen_upper_04          cards: Jh 7d     stack: 10100
+
+  --- preflop ---
+  >> leading: bots (High Card) <<<
+  gen_upper_04          small blind     50
+  bots                  big blind       100
+  gen_upper_04          raise           to 270
+  bots                  call            170
+
+  --- flop ---  [ 2d Jd 6c ]
+  >> leading: gen_upper_04 (Pair)
+  bots                  check         
+  gen_upper_04          raise           to 297
+  bots                  call            297
+
+  --- turn ---  [ 2d Jd 6c 4c ]
+  >> leading: gen_upper_04 (Pair)
+  bots                  raise           to 396
+  gen_upper_04          call            396
+
+  --- river ---  [ 2d Jd 6c 4c Tc ]
+  >> leading: gen_upper_04 (Pair)
+  bots                  check         
+  gen_upper_04          raise           to 1348
+  bots                  call            1348
+
+  >> SHOWDOWN
+     bots                  Ah 4h     Pair
+     gen_upper_04          Jh 7d     Pair
+     gen_upper_04 wins 4622 (main pot)
+
+  Stacks after hand:
+    bots                     7589  (-2311) <<<
+    gen_upper_04            12411  (+2311)
+
+============================================================
+HAND #3
+------------------------------------------------------------
+  [D/SB]  bots                  cards: 5c 9h     stack: 7589 <<<
+  [  BB]  gen_upper_04          cards: 4h 7h     stack: 12411
+
+  --- preflop ---
+  >> leading: bots (High Card) <<<
+  bots                  small blind     50
+  gen_upper_04          big blind       100
+  bots                  call            50
+  gen_upper_04          raise           to 320
+  bots                  fold          
+
+  >> UNCONTESTED
+     gen_upper_04 wins 420 (main pot)
+
+  (if played to river: [ 3s 3d Ac 8d 7d ])
+     gen_upper_04          4h 7h     Two Pair ** would win
+     bots                  5c 9h     Pair <<<
+
+  Stacks after hand:
+    bots                     7489  (-100) <<<
+    gen_upper_04            12511  (+100)
+
+============================================================
+HAND #4
+------------------------------------------------------------
+  [  BB]  bots                  cards: 5h 9s     stack: 7489 <<<
+  [D/SB]  gen_upper_04          cards: 2c 6c     stack: 12511
+
+  --- preflop ---
+  >> leading: bots (High Card) <<<
+  gen_upper_04          small blind     50
+  bots                  big blind       100
+  gen_upper_04          raise           to 270
+  bots                  fold          
+
+  >> UNCONTESTED
+     gen_upper_04 wins 370 (main pot)
+
+  (if played to river: [ 9h 8d Ac 7d Js ])
+     bots                  5h 9s     Pair ** would win <<<
+     gen_upper_04          2c 6c     High Card
+
+  Stacks after hand:
+    bots                     7389  (-100) <<<
+    gen_upper_04            12611  (+100)
+
+============================================================
+HAND #5
+------------------------------------------------------------
+  [D/SB]  bots                  cards: Jh 7d     stack: 7389 <<<
+  [  BB]  gen_upper_04          cards: Jc 7h     stack: 12611
+
+  --- preflop ---
+  >> tied: bots, gen_upper_04 (High Card)
+  bots                  small blind     50
+  gen_upper_04          big blind       100
+  bots                  call            50
+  gen_upper_04          raise           to 320
+  bots                  fold          
+
+  >> UNCONTESTED
+     gen_upper_04 wins 420 (main pot)
+
+  (if played to river: [ 6s Ac 9s Ad Qd ])
+     bots                  Jh 7d     Pair ** would tie <<<
+     gen_upper_04          Jc 7h     Pair ** would tie
+
+  Stacks after hand:
+    bots                     7289  (-100) <<<
+    gen_upper_04            12711  (+100)
+
+============================================================
+HAND #6
+------------------------------------------------------------
+  [  BB]  bots                  cards: 4c 6d     stack: 7289 <<<
+  [D/SB]  gen_upper_04          cards: 4h Jd     stack: 12711
+
+  --- preflop ---
+  >> leading: gen_upper_04 (High Card)
+  gen_upper_04          small blind     50
+  bots                  big blind       100
+  gen_upper_04          raise           to 270
+  bots                  fold          
+
+  >> UNCONTESTED
+     gen_upper_04 wins 370 (main pot)
+
+  (if played to river: [ Qc 8c Ah Js Ad ])
+     gen_upper_04          4h Jd     Two Pair ** would win
+     bots                  4c 6d     Pair <<<
+
+  Stacks after hand:
+    bots                     7189  (-100) <<<
+    gen_upper_04            12811  (+100)
+
+============================================================
+HAND #7
+------------------------------------------------------------
+  [D/SB]  bots                  cards: 8c Qc     stack: 7189 <<<
+  [  BB]  gen_upper_04          cards: 3s Jc     stack: 12811
+
+  --- preflop ---
+  >> leading: bots (High Card) <<<
+  bots                  small blind     50
+  gen_upper_04          big blind       100
+  bots                  raise           to 200
+  gen_upper_04          fold          
+
+  >> UNCONTESTED
+     bots wins 300 (main pot)
+
+  (if played to river: [ Jd Qs 7d 9s Ts ])
+     bots                  8c Qc     Straight ** would win <<<
+     gen_upper_04          3s Jc     Pair
+
+  Stacks after hand:
+    bots                     7289  (+100) <<<
+    gen_upper_04            12711  (-100)
+
+============================================================
+HAND #8
+------------------------------------------------------------
+  [  BB]  bots                  cards: 6h Jc     stack: 7289 <<<
+  [D/SB]  gen_upper_04          cards: 9c 4d     stack: 12711
+
+  --- preflop ---
+  >> leading: bots (High Card) <<<
+  gen_upper_04          small blind     50
+  bots                  big blind       100
+  gen_upper_04          raise           to 270
+  bots                  fold          
+
+  >> UNCONTESTED
+     gen_upper_04 wins 370 (main pot)
+
+  (if played to river: [ Qs 4c 2s 6c 5d ])
+     bots                  6h Jc     Pair ** would win <<<
+     gen_upper_04          9c 4d     Pair
+
+  Stacks after hand:
+    bots                     7189  (-100) <<<
+    gen_upper_04            12811  (+100)
+
+============================================================
+HAND #9
+------------------------------------------------------------
+  [D/SB]  bots                  cards: 3s 7h     stack: 7189 <<<
+  [  BB]  gen_upper_04          cards: Ad 4c     stack: 12811
+
+  --- preflop ---
+  >> leading: gen_upper_04 (High Card)
+  bots                  small blind     50
+  gen_upper_04          big blind       100
+  bots                  call            50
+  gen_upper_04          raise           to 320
+  bots                  fold          
+
+  >> UNCONTESTED
+     gen_upper_04 wins 420 (main pot)
+
+  (if played to river: [ 9s Ac 6d 6h Ks ])
+     gen_upper_04          Ad 4c     Two Pair ** would win
+     bots                  3s 7h     Pair <<<
+
+  Stacks after hand:
+    bots                     7089  (-100) <<<
+    gen_upper_04            12911  (+100)
+
+============================================================
+HAND #10
+------------------------------------------------------------
+  [  BB]  bots                  cards: 9c 5c     stack: 7089 <<<
+  [D/SB]  gen_upper_04          cards: Th Kd     stack: 12911
+
+  --- preflop ---
+  >> leading: gen_upper_04 (High Card)
+  gen_upper_04          small blind     50
+  bots                  big blind       100
+  gen_upper_04          raise           to 270
+  bots                  fold          
+
+  >> UNCONTESTED
+     gen_upper_04 wins 370 (main pot)
+
+  (if played to river: [ As Kc 6c 5d Ks ])
+     gen_upper_04          Th Kd     Trips ** would win
+     bots                  9c 5c     Two Pair <<<
+
+  Stacks after hand:
+    bots                     6989  (-100) <<<
+    gen_upper_04            13011  (+100)
+
+============================================================
+FINAL RESULTS
+============================================================
+  bots                     6989  (-3011) <<<
+  gen_upper_04            13011  (+3011)

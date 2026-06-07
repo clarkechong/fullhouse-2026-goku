@@ -1,0 +1,2254 @@
+Match: bots vs ref_bot_2, aggressor, aggro_bot, equity_bot, mathematician
+Hands: 50 | Seed: 77
+Starting stacks: 10000
+
+============================================================
+HAND #1
+------------------------------------------------------------
+  [   D]  bots                  cards: Tc Ks     stack: 10000 <<<
+  [  SB]  ref_bot_2             cards: 3s 7h     stack: 10000
+  [  BB]  aggressor             cards: Jh 2d     stack: 10000
+  [  MP]  aggro_bot             cards: 4c Qd     stack: 10000
+  [  MP]  equity_bot            cards: 5h 5c     stack: 10000
+  [  CO]  mathematician         cards: As 8c     stack: 10000
+
+  --- preflop ---
+  >> leading: equity_bot (Pair)
+  ref_bot_2             small blind     50
+  aggressor             big blind       100
+  aggro_bot             fold          
+  equity_bot            call            100
+  mathematician         fold          
+  bots                  fold          
+  ref_bot_2             call            50
+  aggressor             raise           to 400
+  equity_bot            call            300
+  ref_bot_2             call            300
+
+  --- flop ---  [ 9d 6s 3c ]
+  >> leading: equity_bot (Pair)
+  ref_bot_2             check         
+  aggressor             raise           to 400
+  equity_bot            call            400
+  ref_bot_2             call            400
+
+  --- turn ---  [ 9d 6s 3c Ac ]
+  >> leading: equity_bot (Pair)
+  ref_bot_2             check         
+  aggressor             check         
+  equity_bot            check         
+
+  --- river ---  [ 9d 6s 3c Ac 4d ]
+  >> leading: equity_bot (Pair)
+  ref_bot_2             check         
+  aggressor             raise           to 200
+  equity_bot            call            200
+  ref_bot_2             call            200
+
+  >> SHOWDOWN
+     ref_bot_2             3s 7h     Pair
+     aggressor             Jh 2d     High Card
+     equity_bot            5h 5c     Pair
+     equity_bot wins 3000 (main pot)
+
+  Stacks after hand:
+    bots                    10000  (+0) <<<
+    ref_bot_2                9000  (-1000)
+    aggressor                9000  (-1000)
+    aggro_bot               10000  (+0)
+    equity_bot              12000  (+2000)
+    mathematician           10000  (+0)
+
+============================================================
+HAND #2
+------------------------------------------------------------
+  [  CO]  bots                  cards: Kd 4s     stack: 10000 <<<
+  [   D]  ref_bot_2             cards: 5h As     stack: 9000
+  [  SB]  aggressor             cards: Ks 8h     stack: 9000
+  [  BB]  aggro_bot             cards: Ac 2h     stack: 10000
+  [  MP]  equity_bot            cards: Ad 4c     stack: 12000
+  [  MP]  mathematician         cards: Jh Js     stack: 10000
+
+  --- preflop ---
+  >> leading: mathematician (Pair)
+  aggressor             small blind     50
+  aggro_bot             big blind       100
+  equity_bot            fold          
+  mathematician         fold          
+  bots                  fold          
+  ref_bot_2             fold          
+  aggressor             call            50
+  aggro_bot             check         
+
+  --- flop ---  [ 6h Ah 5d ]
+  >> leading: aggro_bot (Pair)
+  aggressor             raise           to 300
+  aggro_bot             call            300
+
+  --- turn ---  [ 6h Ah 5d Jc ]
+  >> leading: aggro_bot (Pair)
+  aggressor             raise           to 400
+  aggro_bot             call            400
+
+  --- river ---  [ 6h Ah 5d Jc Qh ]
+  >> leading: aggro_bot (Pair)
+  aggressor             raise           to 400
+  aggro_bot             call            400
+
+  >> SHOWDOWN
+     aggressor             Ks 8h     High Card
+     aggro_bot             Ac 2h     Pair
+     aggro_bot wins 2400 (main pot)
+
+  Stacks after hand:
+    bots                    10000  (+0) <<<
+    ref_bot_2                9000  (+0)
+    aggressor                7800  (-1200)
+    aggro_bot               11200  (+1200)
+    equity_bot              12000  (+0)
+    mathematician           10000  (+0)
+
+============================================================
+HAND #3
+------------------------------------------------------------
+  [  MP]  bots                  cards: 6h Kh     stack: 10000 <<<
+  [  CO]  ref_bot_2             cards: As 9s     stack: 9000
+  [   D]  aggressor             cards: Ks 8c     stack: 7800
+  [  SB]  aggro_bot             cards: 8d Ac     stack: 11200
+  [  BB]  equity_bot            cards: Th 7s     stack: 12000
+  [  MP]  mathematician         cards: 8s Td     stack: 10000
+
+  --- preflop ---
+  >> leading: ref_bot_2 (High Card)
+  aggro_bot             small blind     50
+  equity_bot            big blind       100
+  mathematician         fold          
+  bots                  fold          
+  ref_bot_2             fold          
+  aggressor             raise           to 600
+  aggro_bot             fold          
+  equity_bot            fold          
+
+  >> UNCONTESTED
+     aggressor wins 750 (main pot)
+
+  (if played to river: [ 2h Qs Kc 4h 7c ])
+     aggressor             Ks 8c     Pair ** would win
+     bots                  6h Kh     Pair <<<
+     equity_bot            Th 7s     Pair
+     ref_bot_2             As 9s     High Card
+     aggro_bot             8d Ac     High Card
+     mathematician         8s Td     High Card
+
+  Stacks after hand:
+    bots                    10000  (+0) <<<
+    ref_bot_2                9000  (+0)
+    aggressor                7950  (+150)
+    aggro_bot               11150  (-50)
+    equity_bot              11900  (-100)
+    mathematician           10000  (+0)
+
+============================================================
+HAND #4
+------------------------------------------------------------
+  [  MP]  bots                  cards: 6c 9c     stack: 10000 <<<
+  [  MP]  ref_bot_2             cards: Jh 4s     stack: 9000
+  [  CO]  aggressor             cards: 4h 2c     stack: 7950
+  [   D]  aggro_bot             cards: Jc 3d     stack: 11150
+  [  SB]  equity_bot            cards: 2h Js     stack: 11900
+  [  BB]  mathematician         cards: Ks Td     stack: 10000
+
+  --- preflop ---
+  >> leading: mathematician (High Card)
+  equity_bot            small blind     50
+  mathematician         big blind       100
+  bots                  fold          
+  ref_bot_2             fold          
+  aggressor             call            100
+  aggro_bot             fold          
+  equity_bot            fold          
+  mathematician         check         
+
+  --- flop ---  [ Kc 9d Ad ]
+  >> leading: mathematician (Pair)
+  mathematician         check         
+  aggressor             raise           to 400
+  mathematician         fold          
+
+  >> UNCONTESTED
+     aggressor wins 650 (main pot)
+
+  (if played to river: [ Kc 9d Ad 5c Qc ])
+     bots                  6c 9c     Flush ** would win <<<
+     mathematician         Ks Td     Pair
+     ref_bot_2             Jh 4s     High Card
+     aggro_bot             Jc 3d     High Card
+     equity_bot            2h Js     High Card
+     aggressor             4h 2c     High Card
+
+  Stacks after hand:
+    bots                    10000  (+0) <<<
+    ref_bot_2                9000  (+0)
+    aggressor                8100  (+150)
+    aggro_bot               11150  (+0)
+    equity_bot              11850  (-50)
+    mathematician            9900  (-100)
+
+============================================================
+HAND #5
+------------------------------------------------------------
+  [  BB]  bots                  cards: Jd 9h     stack: 10000 <<<
+  [  MP]  ref_bot_2             cards: Kc Td     stack: 9000
+  [  MP]  aggressor             cards: 3h 2d     stack: 8100
+  [  CO]  aggro_bot             cards: Th Tc     stack: 11150
+  [   D]  equity_bot            cards: 3c 2c     stack: 11850
+  [  SB]  mathematician         cards: 6s 6d     stack: 9900
+
+  --- preflop ---
+  >> leading: aggro_bot (Pair)
+  mathematician         small blind     50
+  bots                  big blind       100
+  ref_bot_2             fold          
+  aggressor             call            100
+  aggro_bot             raise           to 350
+  equity_bot            fold          
+  mathematician         fold          
+  bots                  fold          
+  aggressor             raise           to 1200
+  aggro_bot             raise           to 3600
+  aggressor             raise           to 8100
+  aggro_bot             ALL IN        
+
+  --- river ---  [ 5d 5h Ah 8c 6h ]
+  >> leading: aggro_bot (Two Pair)
+
+  >> SHOWDOWN
+     aggressor             3h 2d     Pair
+     aggro_bot             Th Tc     Two Pair
+     aggro_bot wins 200 (main pot)
+     aggro_bot wins 150 (side pot)
+     aggro_bot wins 16000 (side pot)
+     aggro_bot wins 3050 (side pot)
+
+  Stacks after hand:
+    bots                     9900  (-100) <<<
+    ref_bot_2                9000  (+0)
+    aggressor                   0  (-8100)
+    aggro_bot               19400  (+8250)
+    equity_bot              11850  (+0)
+    mathematician            9850  (-50)
+
+============================================================
+HAND #6
+------------------------------------------------------------
+  [   D]  bots                  cards: 9d Qd     stack: 9900 <<<
+  [  SB]  ref_bot_2             cards: Ks 4c     stack: 9000
+  [  BB]  aggro_bot             cards: Jd 3d     stack: 19400
+  [  MP]  equity_bot            cards: 4h Js     stack: 11850
+  [  CO]  mathematician         cards: Jh Kh     stack: 9850
+
+  --- preflop ---
+  >> leading: mathematician (High Card)
+  ref_bot_2             small blind     50
+  aggro_bot             big blind       100
+  equity_bot            fold          
+  mathematician         fold          
+  bots                  fold          
+  ref_bot_2             call            50
+  aggro_bot             check         
+
+  --- flop ---  [ Tc Kd 5c ]
+  >> leading: ref_bot_2 (Pair)
+  ref_bot_2             check         
+  aggro_bot             check         
+
+  --- turn ---  [ Tc Kd 5c Kc ]
+  >> leading: ref_bot_2 (Trips)
+  ref_bot_2             check         
+  aggro_bot             check         
+
+  --- river ---  [ Tc Kd 5c Kc 7h ]
+  >> leading: ref_bot_2 (Trips)
+  ref_bot_2             check         
+  aggro_bot             check         
+
+  >> SHOWDOWN
+     ref_bot_2             Ks 4c     Trips
+     aggro_bot             Jd 3d     Pair
+     ref_bot_2 wins 200 (main pot)
+
+  Stacks after hand:
+    bots                     9900  (+0) <<<
+    ref_bot_2                9100  (+100)
+    aggro_bot               19300  (-100)
+    equity_bot              11850  (+0)
+    mathematician            9850  (+0)
+
+============================================================
+HAND #7
+------------------------------------------------------------
+  [  CO]  bots                  cards: 7h 6h     stack: 9900 <<<
+  [   D]  ref_bot_2             cards: Kc Jd     stack: 9100
+  [  SB]  aggro_bot             cards: 8h 7d     stack: 19300
+  [  BB]  equity_bot            cards: Qh 3h     stack: 11850
+  [  MP]  mathematician         cards: 2c Ad     stack: 9850
+
+  --- preflop ---
+  >> leading: mathematician (High Card)
+  aggro_bot             small blind     50
+  equity_bot            big blind       100
+  mathematician         fold          
+  bots                  fold          
+  ref_bot_2             fold          
+  aggro_bot             call            50
+  equity_bot            check         
+
+  --- flop ---  [ Qs Jc 9h ]
+  >> leading: equity_bot (Pair)
+  aggro_bot             check         
+  equity_bot            raise           to 100
+  aggro_bot             call            100
+
+  --- turn ---  [ Qs Jc 9h 3d ]
+  >> leading: equity_bot (Two Pair)
+  aggro_bot             check         
+  equity_bot            raise           to 300
+  aggro_bot             fold          
+
+  >> UNCONTESTED
+     equity_bot wins 700 (main pot)
+
+  (if played to river: [ Qs Jc 9h 3d Ts ])
+     ref_bot_2             Kc Jd     Straight ** would win
+     aggro_bot             8h 7d     Straight
+     equity_bot            Qh 3h     Two Pair
+     mathematician         2c Ad     High Card
+     bots                  7h 6h     High Card <<<
+
+  Stacks after hand:
+    bots                     9900  (+0) <<<
+    ref_bot_2                9100  (+0)
+    aggro_bot               19100  (-200)
+    equity_bot              12050  (+200)
+    mathematician            9850  (+0)
+
+============================================================
+HAND #8
+------------------------------------------------------------
+  [  MP]  bots                  cards: Js 6s     stack: 9900 <<<
+  [  CO]  ref_bot_2             cards: Qs Jd     stack: 9100
+  [   D]  aggro_bot             cards: 5s 2h     stack: 19100
+  [  SB]  equity_bot            cards: Qh 8h     stack: 12050
+  [  BB]  mathematician         cards: Kc Th     stack: 9850
+
+  --- preflop ---
+  >> leading: mathematician (High Card)
+  equity_bot            small blind     50
+  mathematician         big blind       100
+  bots                  fold          
+  ref_bot_2             fold          
+  aggro_bot             fold          
+  equity_bot            call            50
+  mathematician         check         
+
+  --- flop ---  [ 7h Ad 8s ]
+  >> leading: equity_bot (Pair)
+  equity_bot            raise           to 100
+  mathematician         call            100
+
+  --- turn ---  [ 7h Ad 8s 8c ]
+  >> leading: equity_bot (Trips)
+  equity_bot            raise           to 300
+  mathematician         fold          
+
+  >> UNCONTESTED
+     equity_bot wins 700 (main pot)
+
+  (if played to river: [ 7h Ad 8s 8c 4s ])
+     equity_bot            Qh 8h     Trips ** would win
+     mathematician         Kc Th     Pair
+     ref_bot_2             Qs Jd     Pair
+     bots                  Js 6s     Pair <<<
+     aggro_bot             5s 2h     Pair
+
+  Stacks after hand:
+    bots                     9900  (+0) <<<
+    ref_bot_2                9100  (+0)
+    aggro_bot               19100  (+0)
+    equity_bot              12250  (+200)
+    mathematician            9650  (-200)
+
+============================================================
+HAND #9
+------------------------------------------------------------
+  [  BB]  bots                  cards: 2h 3d     stack: 9900 <<<
+  [  MP]  ref_bot_2             cards: 6d 9s     stack: 9100
+  [  CO]  aggro_bot             cards: Ah Jd     stack: 19100
+  [   D]  equity_bot            cards: Ks Kd     stack: 12250
+  [  SB]  mathematician         cards: 7h Qd     stack: 9650
+
+  --- preflop ---
+  >> leading: equity_bot (Pair)
+  mathematician         small blind     50
+  bots                  big blind       100
+  ref_bot_2             fold          
+  aggro_bot             fold          
+  equity_bot            raise           to 250
+  mathematician         fold          
+  bots                  call            150
+
+  --- flop ---  [ 2d Tc Kc ]
+  >> leading: equity_bot (Trips)
+  bots                  raise           to 302
+  equity_bot            raise           to 639
+  bots                  call            337
+
+  --- turn ---  [ 2d Tc Kc Kh ]
+  >> leading: equity_bot (Quads)
+  bots                  raise           to 1005
+  equity_bot            raise           to 2124
+  bots                  call            1119
+
+  --- river ---  [ 2d Tc Kc Kh Th ]
+  >> leading: equity_bot (Quads)
+  bots                  raise           to 3341
+  equity_bot            raise           to 7062
+  bots                  fold          
+
+  >> UNCONTESTED
+     equity_bot wins 16479 (main pot)
+
+  (if played to river: [ 2d Tc Kc Kh Th ])
+     equity_bot            Ks Kd     Quads ** would win
+     aggro_bot             Ah Jd     Two Pair
+     mathematician         7h Qd     Two Pair
+     ref_bot_2             6d 9s     Two Pair
+     bots                  2h 3d     Two Pair <<<
+
+  Stacks after hand:
+    bots                     3546  (-6354) <<<
+    ref_bot_2                9100  (+0)
+    aggro_bot               19100  (+0)
+    equity_bot              18654  (+6404)
+    mathematician            9600  (-50)
+
+============================================================
+HAND #10
+------------------------------------------------------------
+  [  SB]  bots                  cards: 9h 6s     stack: 3546 <<<
+  [  BB]  ref_bot_2             cards: 8d 9c     stack: 9100
+  [  MP]  aggro_bot             cards: Tc 6h     stack: 19100
+  [  CO]  equity_bot            cards: Qd 5s     stack: 18654
+  [   D]  mathematician         cards: 2d Jh     stack: 9600
+
+  --- preflop ---
+  >> leading: equity_bot (High Card)
+  bots                  small blind     50
+  ref_bot_2             big blind       100
+  aggro_bot             fold          
+  equity_bot            fold          
+  mathematician         fold          
+  bots                  raise           to 200
+  ref_bot_2             call            100
+
+  --- flop ---  [ 9d Ah 8s ]
+  >> leading: ref_bot_2 (Two Pair)
+  bots                  raise           to 220
+  ref_bot_2             fold          
+
+  >> UNCONTESTED
+     bots wins 620 (main pot)
+
+  (if played to river: [ 9d Ah 8s Kh 3s ])
+     ref_bot_2             8d 9c     Two Pair ** would win
+     bots                  9h 6s     Pair <<<
+     equity_bot            Qd 5s     High Card
+     mathematician         2d Jh     High Card
+     aggro_bot             Tc 6h     High Card
+
+  Stacks after hand:
+    bots                     3746  (+200) <<<
+    ref_bot_2                8900  (-200)
+    aggro_bot               19100  (+0)
+    equity_bot              18654  (+0)
+    mathematician            9600  (+0)
+
+============================================================
+HAND #11
+------------------------------------------------------------
+  [   D]  bots                  cards: 2h 2s     stack: 3746 <<<
+  [  SB]  ref_bot_2             cards: Jh Qd     stack: 8900
+  [  BB]  aggro_bot             cards: 3c Tc     stack: 19100
+  [  MP]  equity_bot            cards: Th Ad     stack: 18654
+  [  CO]  mathematician         cards: 7s 5s     stack: 9600
+
+  --- preflop ---
+  >> leading: bots (Pair) <<<
+  ref_bot_2             small blind     50
+  aggro_bot             big blind       100
+  equity_bot            call            100
+  mathematician         fold          
+  bots                  fold          
+  ref_bot_2             call            50
+  aggro_bot             check         
+
+  --- flop ---  [ 2d 7h 8d ]
+  >> leading: equity_bot (High Card)
+  ref_bot_2             check         
+  aggro_bot             check         
+  equity_bot            check         
+
+  --- turn ---  [ 2d 7h 8d 9s ]
+  >> leading: equity_bot (High Card)
+  ref_bot_2             check         
+  aggro_bot             check         
+  equity_bot            check         
+
+  --- river ---  [ 2d 7h 8d 9s 4d ]
+  >> leading: equity_bot (High Card)
+  ref_bot_2             check         
+  aggro_bot             check         
+  equity_bot            check         
+
+  >> SHOWDOWN
+     ref_bot_2             Jh Qd     High Card
+     aggro_bot             3c Tc     High Card
+     equity_bot            Th Ad     High Card
+     equity_bot wins 300 (main pot)
+
+  Stacks after hand:
+    bots                     3746  (+0) <<<
+    ref_bot_2                8800  (-100)
+    aggro_bot               19000  (-100)
+    equity_bot              18854  (+200)
+    mathematician            9600  (+0)
+
+============================================================
+HAND #12
+------------------------------------------------------------
+  [  CO]  bots                  cards: Kc 9h     stack: 3746 <<<
+  [   D]  ref_bot_2             cards: Jd 3s     stack: 8800
+  [  SB]  aggro_bot             cards: 3h Ts     stack: 19000
+  [  BB]  equity_bot            cards: Jc Ac     stack: 18854
+  [  MP]  mathematician         cards: 8s As     stack: 9600
+
+  --- preflop ---
+  >> leading: equity_bot (High Card)
+  aggro_bot             small blind     50
+  equity_bot            big blind       100
+  mathematician         fold          
+  bots                  fold          
+  ref_bot_2             fold          
+  aggro_bot             call            50
+  equity_bot            check         
+
+  --- flop ---  [ 9s 4c Ah ]
+  >> leading: equity_bot (Pair)
+  aggro_bot             check         
+  equity_bot            raise           to 150
+  aggro_bot             fold          
+
+  >> UNCONTESTED
+     equity_bot wins 350 (main pot)
+
+  (if played to river: [ 9s 4c Ah 8d 2d ])
+     mathematician         8s As     Two Pair ** would win
+     equity_bot            Jc Ac     Pair
+     bots                  Kc 9h     Pair <<<
+     ref_bot_2             Jd 3s     High Card
+     aggro_bot             3h Ts     High Card
+
+  Stacks after hand:
+    bots                     3746  (+0) <<<
+    ref_bot_2                8800  (+0)
+    aggro_bot               18900  (-100)
+    equity_bot              18954  (+100)
+    mathematician            9600  (+0)
+
+============================================================
+HAND #13
+------------------------------------------------------------
+  [  MP]  bots                  cards: 6c 3h     stack: 3746 <<<
+  [  CO]  ref_bot_2             cards: 3s 5s     stack: 8800
+  [   D]  aggro_bot             cards: 4d Td     stack: 18900
+  [  SB]  equity_bot            cards: 6h Jh     stack: 18954
+  [  BB]  mathematician         cards: 7d 7h     stack: 9600
+
+  --- preflop ---
+  >> leading: mathematician (Pair)
+  equity_bot            small blind     50
+  mathematician         big blind       100
+  bots                  fold          
+  ref_bot_2             fold          
+  aggro_bot             fold          
+  equity_bot            fold          
+
+  >> UNCONTESTED
+     mathematician wins 150 (main pot)
+
+  (if played to river: [ 6s Ad 9d Kc Ts ])
+     aggro_bot             4d Td     Pair ** would win
+     mathematician         7d 7h     Pair
+     equity_bot            6h Jh     Pair
+     bots                  6c 3h     Pair <<<
+     ref_bot_2             3s 5s     High Card
+
+  Stacks after hand:
+    bots                     3746  (+0) <<<
+    ref_bot_2                8800  (+0)
+    aggro_bot               18900  (+0)
+    equity_bot              18904  (-50)
+    mathematician            9650  (+50)
+
+============================================================
+HAND #14
+------------------------------------------------------------
+  [  BB]  bots                  cards: Tc 8d     stack: 3746 <<<
+  [  MP]  ref_bot_2             cards: 5c 2d     stack: 8800
+  [  CO]  aggro_bot             cards: 8h Ks     stack: 18900
+  [   D]  equity_bot            cards: 5s 3d     stack: 18904
+  [  SB]  mathematician         cards: Kc Th     stack: 9650
+
+  --- preflop ---
+  >> leading: mathematician (High Card)
+  mathematician         small blind     50
+  bots                  big blind       100
+  ref_bot_2             fold          
+  aggro_bot             fold          
+  equity_bot            fold          
+  mathematician         call            50
+  bots                  raise           to 200
+  mathematician         call            100
+
+  --- flop ---  [ 5d As 8s ]
+  >> leading: bots (Pair) <<<
+  mathematician         check         
+  bots                  raise           to 220
+  mathematician         fold          
+
+  >> UNCONTESTED
+     bots wins 620 (main pot)
+
+  (if played to river: [ 5d As 8s Qs 3s ])
+     aggro_bot             8h Ks     Flush ** would win
+     equity_bot            5s 3d     Flush
+     bots                  Tc 8d     Pair <<<
+     ref_bot_2             5c 2d     Pair
+     mathematician         Kc Th     High Card
+
+  Stacks after hand:
+    bots                     3946  (+200) <<<
+    ref_bot_2                8800  (+0)
+    aggro_bot               18900  (+0)
+    equity_bot              18904  (+0)
+    mathematician            9450  (-200)
+
+============================================================
+HAND #15
+------------------------------------------------------------
+  [  SB]  bots                  cards: 5s 7d     stack: 3946 <<<
+  [  BB]  ref_bot_2             cards: 7s 2d     stack: 8800
+  [  MP]  aggro_bot             cards: 2c Td     stack: 18900
+  [  CO]  equity_bot            cards: Kd Qc     stack: 18904
+  [   D]  mathematician         cards: 8d 2s     stack: 9450
+
+  --- preflop ---
+  >> leading: equity_bot (High Card)
+  bots                  small blind     50
+  ref_bot_2             big blind       100
+  aggro_bot             fold          
+  equity_bot            call            100
+  mathematician         fold          
+  bots                  fold          
+  ref_bot_2             check         
+
+  --- flop ---  [ 8s 6h Qd ]
+  >> leading: equity_bot (Pair)
+  ref_bot_2             check         
+  equity_bot            raise           to 187
+  ref_bot_2             fold          
+
+  >> UNCONTESTED
+     equity_bot wins 437 (main pot)
+
+  (if played to river: [ 8s 6h Qd 8h 3c ])
+     mathematician         8d 2s     Trips ** would win
+     equity_bot            Kd Qc     Two Pair
+     aggro_bot             2c Td     Pair
+     bots                  5s 7d     Pair <<<
+     ref_bot_2             7s 2d     Pair
+
+  Stacks after hand:
+    bots                     3896  (-50) <<<
+    ref_bot_2                8700  (-100)
+    aggro_bot               18900  (+0)
+    equity_bot              19054  (+150)
+    mathematician            9450  (+0)
+
+============================================================
+HAND #16
+------------------------------------------------------------
+  [   D]  bots                  cards: 7c Kc     stack: 3896 <<<
+  [  SB]  ref_bot_2             cards: Ad 5c     stack: 8700
+  [  BB]  aggro_bot             cards: 9s 8d     stack: 18900
+  [  MP]  equity_bot            cards: 6c 5h     stack: 19054
+  [  CO]  mathematician         cards: 4d Qh     stack: 9450
+
+  --- preflop ---
+  >> leading: ref_bot_2 (High Card)
+  ref_bot_2             small blind     50
+  aggro_bot             big blind       100
+  equity_bot            fold          
+  mathematician         fold          
+  bots                  fold          
+  ref_bot_2             call            50
+  aggro_bot             check         
+
+  --- flop ---  [ 3s 9d 5d ]
+  >> leading: aggro_bot (Pair)
+  ref_bot_2             check         
+  aggro_bot             raise           to 110
+  ref_bot_2             fold          
+
+  >> UNCONTESTED
+     aggro_bot wins 310 (main pot)
+
+  (if played to river: [ 3s 9d 5d 7h 4h ])
+     equity_bot            6c 5h     Straight ** would win
+     aggro_bot             9s 8d     Pair
+     bots                  7c Kc     Pair <<<
+     ref_bot_2             Ad 5c     Pair
+     mathematician         4d Qh     Pair
+
+  Stacks after hand:
+    bots                     3896  (+0) <<<
+    ref_bot_2                8600  (-100)
+    aggro_bot               19000  (+100)
+    equity_bot              19054  (+0)
+    mathematician            9450  (+0)
+
+============================================================
+HAND #17
+------------------------------------------------------------
+  [  CO]  bots                  cards: 5s As     stack: 3896 <<<
+  [   D]  ref_bot_2             cards: 6h Jh     stack: 8600
+  [  SB]  aggro_bot             cards: 2s 7c     stack: 19000
+  [  BB]  equity_bot            cards: 3d 5d     stack: 19054
+  [  MP]  mathematician         cards: 8c Ad     stack: 9450
+
+  --- preflop ---
+  >> leading: mathematician (High Card)
+  aggro_bot             small blind     50
+  equity_bot            big blind       100
+  mathematician         fold          
+  bots                  fold          
+  ref_bot_2             fold          
+  aggro_bot             call            50
+  equity_bot            check         
+
+  --- flop ---  [ Js 7h 9c ]
+  >> leading: aggro_bot (Pair)
+  aggro_bot             raise           to 100
+  equity_bot            fold          
+
+  >> UNCONTESTED
+     aggro_bot wins 300 (main pot)
+
+  (if played to river: [ Js 7h 9c 4d Kd ])
+     ref_bot_2             6h Jh     Pair ** would win
+     aggro_bot             2s 7c     Pair
+     mathematician         8c Ad     High Card
+     bots                  5s As     High Card <<<
+     equity_bot            3d 5d     High Card
+
+  Stacks after hand:
+    bots                     3896  (+0) <<<
+    ref_bot_2                8600  (+0)
+    aggro_bot               19100  (+100)
+    equity_bot              18954  (-100)
+    mathematician            9450  (+0)
+
+============================================================
+HAND #18
+------------------------------------------------------------
+  [  MP]  bots                  cards: 6h 7d     stack: 3896 <<<
+  [  CO]  ref_bot_2             cards: 6s 8h     stack: 8600
+  [   D]  aggro_bot             cards: 8d 7c     stack: 19100
+  [  SB]  equity_bot            cards: 4h Kd     stack: 18954
+  [  BB]  mathematician         cards: Ac Qc     stack: 9450
+
+  --- preflop ---
+  >> leading: mathematician (High Card)
+  equity_bot            small blind     50
+  mathematician         big blind       100
+  bots                  fold          
+  ref_bot_2             fold          
+  aggro_bot             fold          
+  equity_bot            fold          
+
+  >> UNCONTESTED
+     mathematician wins 150 (main pot)
+
+  (if played to river: [ Qd 4d Jc 9h 5d ])
+     mathematician         Ac Qc     Pair ** would win
+     equity_bot            4h Kd     Pair
+     aggro_bot             8d 7c     High Card
+     ref_bot_2             6s 8h     High Card
+     bots                  6h 7d     High Card <<<
+
+  Stacks after hand:
+    bots                     3896  (+0) <<<
+    ref_bot_2                8600  (+0)
+    aggro_bot               19100  (+0)
+    equity_bot              18904  (-50)
+    mathematician            9500  (+50)
+
+============================================================
+HAND #19
+------------------------------------------------------------
+  [  BB]  bots                  cards: As Qc     stack: 3896 <<<
+  [  MP]  ref_bot_2             cards: 3s 5c     stack: 8600
+  [  CO]  aggro_bot             cards: Ah Jh     stack: 19100
+  [   D]  equity_bot            cards: 9h Ks     stack: 18904
+  [  SB]  mathematician         cards: 4h 4c     stack: 9500
+
+  --- preflop ---
+  >> leading: mathematician (Pair)
+  mathematician         small blind     50
+  bots                  big blind       100
+  ref_bot_2             fold          
+  aggro_bot             raise           to 250
+  equity_bot            fold          
+  mathematician         fold          
+  bots                  call            150
+
+  --- flop ---  [ 9s Qh Qd ]
+  >> leading: bots (Trips) <<<
+  bots                  raise           to 412
+  aggro_bot             call            412
+
+  --- turn ---  [ 9s Qh Qd 8c ]
+  >> leading: bots (Trips) <<<
+  bots                  raise           to 1030
+  aggro_bot             call            1030
+
+  --- river ---  [ 9s Qh Qd 8c 7s ]
+  >> leading: bots (Trips) <<<
+  bots                  ALL IN        
+  aggro_bot             call            2204
+
+  >> SHOWDOWN
+     bots                  As Qc     Trips
+     aggro_bot             Ah Jh     Pair
+     bots wins 150 (main pot)
+     bots wins 7692 (side pot)
+
+  Stacks after hand:
+    bots                     7842  (+3946) <<<
+    ref_bot_2                8600  (+0)
+    aggro_bot               15204  (-3896)
+    equity_bot              18904  (+0)
+    mathematician            9450  (-50)
+
+============================================================
+HAND #20
+------------------------------------------------------------
+  [  SB]  bots                  cards: Ac 7d     stack: 7842 <<<
+  [  BB]  ref_bot_2             cards: Qd Jc     stack: 8600
+  [  MP]  aggro_bot             cards: 9d Kh     stack: 15204
+  [  CO]  equity_bot            cards: 7c Jd     stack: 18904
+  [   D]  mathematician         cards: 5c Qs     stack: 9450
+
+  --- preflop ---
+  >> leading: bots (High Card) <<<
+  bots                  small blind     50
+  ref_bot_2             big blind       100
+  aggro_bot             fold          
+  equity_bot            fold          
+  mathematician         fold          
+  bots                  raise           to 200
+  ref_bot_2             call            100
+
+  --- flop ---  [ Kc 4s 2h ]
+  >> leading: bots (High Card) <<<
+  bots                  check         
+  ref_bot_2             check         
+
+  --- turn ---  [ Kc 4s 2h 8d ]
+  >> leading: bots (High Card) <<<
+  bots                  check         
+  ref_bot_2             check         
+
+  --- river ---  [ Kc 4s 2h 8d 6d ]
+  >> leading: bots (High Card) <<<
+  bots                  check         
+  ref_bot_2             check         
+
+  >> SHOWDOWN
+     bots                  Ac 7d     High Card
+     ref_bot_2             Qd Jc     High Card
+     bots wins 400 (main pot)
+
+  Stacks after hand:
+    bots                     8042  (+200) <<<
+    ref_bot_2                8400  (-200)
+    aggro_bot               15204  (+0)
+    equity_bot              18904  (+0)
+    mathematician            9450  (+0)
+
+============================================================
+HAND #21
+------------------------------------------------------------
+  [   D]  bots                  cards: 3d 2d     stack: 8042 <<<
+  [  SB]  ref_bot_2             cards: 7d Jc     stack: 8400
+  [  BB]  aggro_bot             cards: 4h Tc     stack: 15204
+  [  MP]  equity_bot            cards: Ts 4d     stack: 18904
+  [  CO]  mathematician         cards: 9h Kh     stack: 9450
+
+  --- preflop ---
+  >> leading: mathematician (High Card)
+  ref_bot_2             small blind     50
+  aggro_bot             big blind       100
+  equity_bot            fold          
+  mathematician         fold          
+  bots                  fold          
+  ref_bot_2             call            50
+  aggro_bot             check         
+
+  --- flop ---  [ Qc 8h 4c ]
+  >> leading: aggro_bot (Pair)
+  ref_bot_2             check         
+  aggro_bot             raise           to 110
+  ref_bot_2             fold          
+
+  >> UNCONTESTED
+     aggro_bot wins 310 (main pot)
+
+  (if played to river: [ Qc 8h 4c Kd 2c ])
+     mathematician         9h Kh     Pair ** would win
+     aggro_bot             4h Tc     Pair
+     equity_bot            Ts 4d     Pair
+     bots                  3d 2d     Pair <<<
+     ref_bot_2             7d Jc     High Card
+
+  Stacks after hand:
+    bots                     8042  (+0) <<<
+    ref_bot_2                8300  (-100)
+    aggro_bot               15304  (+100)
+    equity_bot              18904  (+0)
+    mathematician            9450  (+0)
+
+============================================================
+HAND #22
+------------------------------------------------------------
+  [  CO]  bots                  cards: 6d 9d     stack: 8042 <<<
+  [   D]  ref_bot_2             cards: 5h Jd     stack: 8300
+  [  SB]  aggro_bot             cards: 4s Ad     stack: 15304
+  [  BB]  equity_bot            cards: Jc 7h     stack: 18904
+  [  MP]  mathematician         cards: 4d 4c     stack: 9450
+
+  --- preflop ---
+  >> leading: mathematician (Pair)
+  aggro_bot             small blind     50
+  equity_bot            big blind       100
+  mathematician         fold          
+  bots                  fold          
+  ref_bot_2             fold          
+  aggro_bot             call            50
+  equity_bot            check         
+
+  --- flop ---  [ Js 9c 8c ]
+  >> leading: equity_bot (Pair)
+  aggro_bot             check         
+  equity_bot            raise           to 100
+  aggro_bot             call            100
+
+  --- turn ---  [ Js 9c 8c 5d ]
+  >> leading: equity_bot (Pair)
+  aggro_bot             check         
+  equity_bot            raise           to 200
+  aggro_bot             call            200
+
+  --- river ---  [ Js 9c 8c 5d Td ]
+  >> leading: equity_bot (Straight)
+  aggro_bot             check         
+  equity_bot            raise           to 400
+  aggro_bot             fold          
+
+  >> UNCONTESTED
+     equity_bot wins 1200 (main pot)
+
+  (if played to river: [ Js 9c 8c 5d Td ])
+     equity_bot            Jc 7h     Straight ** would win
+     ref_bot_2             5h Jd     Two Pair
+     bots                  6d 9d     Pair <<<
+     mathematician         4d 4c     Pair
+     aggro_bot             4s Ad     High Card
+
+  Stacks after hand:
+    bots                     8042  (+0) <<<
+    ref_bot_2                8300  (+0)
+    aggro_bot               14904  (-400)
+    equity_bot              19304  (+400)
+    mathematician            9450  (+0)
+
+============================================================
+HAND #23
+------------------------------------------------------------
+  [  MP]  bots                  cards: Js Jd     stack: 8042 <<<
+  [  CO]  ref_bot_2             cards: Ac 6s     stack: 8300
+  [   D]  aggro_bot             cards: Th 7s     stack: 14904
+  [  SB]  equity_bot            cards: 3d 2h     stack: 19304
+  [  BB]  mathematician         cards: Kh 2s     stack: 9450
+
+  --- preflop ---
+  >> leading: bots (Pair) <<<
+  equity_bot            small blind     50
+  mathematician         big blind       100
+  bots                  raise           to 300
+  ref_bot_2             fold          
+  aggro_bot             fold          
+  equity_bot            fold          
+  mathematician         fold          
+
+  >> UNCONTESTED
+     bots wins 450 (main pot)
+
+  (if played to river: [ 5h 2d 7h Qh 4h ])
+     mathematician         Kh 2s     Flush ** would win
+     aggro_bot             Th 7s     Flush
+     equity_bot            3d 2h     Flush
+     bots                  Js Jd     Pair <<<
+     ref_bot_2             Ac 6s     High Card
+
+  Stacks after hand:
+    bots                     8192  (+150) <<<
+    ref_bot_2                8300  (+0)
+    aggro_bot               14904  (+0)
+    equity_bot              19254  (-50)
+    mathematician            9350  (-100)
+
+============================================================
+HAND #24
+------------------------------------------------------------
+  [  BB]  bots                  cards: Qh Jc     stack: 8192 <<<
+  [  MP]  ref_bot_2             cards: 2c Kd     stack: 8300
+  [  CO]  aggro_bot             cards: Tc 8d     stack: 14904
+  [   D]  equity_bot            cards: Ts Js     stack: 19254
+  [  SB]  mathematician         cards: Ac Ad     stack: 9350
+
+  --- preflop ---
+  >> leading: mathematician (Pair)
+  mathematician         small blind     50
+  bots                  big blind       100
+  ref_bot_2             fold          
+  aggro_bot             fold          
+  equity_bot            call            100
+  mathematician         call            50
+  bots                  check         
+
+  --- flop ---  [ 7d 4h 5d ]
+  >> leading: mathematician (Pair)
+  mathematician         check         
+  bots                  check         
+  equity_bot            check         
+
+  --- turn ---  [ 7d 4h 5d 5c ]
+  >> leading: mathematician (Two Pair)
+  mathematician         check         
+  bots                  check         
+  equity_bot            check         
+
+  --- river ---  [ 7d 4h 5d 5c 6h ]
+  >> leading: mathematician (Two Pair)
+  mathematician         check         
+  bots                  check         
+  equity_bot            check         
+
+  >> SHOWDOWN
+     bots                  Qh Jc     Pair
+     equity_bot            Ts Js     Pair
+     mathematician         Ac Ad     Two Pair
+     mathematician wins 300 (main pot)
+
+  Stacks after hand:
+    bots                     8092  (-100) <<<
+    ref_bot_2                8300  (+0)
+    aggro_bot               14904  (+0)
+    equity_bot              19154  (-100)
+    mathematician            9550  (+200)
+
+============================================================
+HAND #25
+------------------------------------------------------------
+  [  SB]  bots                  cards: Kh 4c     stack: 8092 <<<
+  [  BB]  ref_bot_2             cards: Kc Td     stack: 8300
+  [  MP]  aggro_bot             cards: Qh Qs     stack: 14904
+  [  CO]  equity_bot            cards: Tc 2h     stack: 19154
+  [   D]  mathematician         cards: 8c 5h     stack: 9550
+
+  --- preflop ---
+  >> leading: aggro_bot (Pair)
+  bots                  small blind     50
+  ref_bot_2             big blind       100
+  aggro_bot             raise           to 250
+  equity_bot            fold          
+  mathematician         fold          
+  bots                  fold          
+  ref_bot_2             fold          
+
+  >> UNCONTESTED
+     aggro_bot wins 400 (main pot)
+
+  (if played to river: [ 5c Jd 7h 2s Qd ])
+     aggro_bot             Qh Qs     Trips ** would win
+     mathematician         8c 5h     Pair
+     equity_bot            Tc 2h     Pair
+     ref_bot_2             Kc Td     High Card
+     bots                  Kh 4c     High Card <<<
+
+  Stacks after hand:
+    bots                     8042  (-50) <<<
+    ref_bot_2                8200  (-100)
+    aggro_bot               15054  (+150)
+    equity_bot              19154  (+0)
+    mathematician            9550  (+0)
+
+============================================================
+HAND #26
+------------------------------------------------------------
+  [   D]  bots                  cards: Ah 5c     stack: 8042 <<<
+  [  SB]  ref_bot_2             cards: 8s 9s     stack: 8200
+  [  BB]  aggro_bot             cards: 4d 2d     stack: 15054
+  [  MP]  equity_bot            cards: 9h 7d     stack: 19154
+  [  CO]  mathematician         cards: Kd 4s     stack: 9550
+
+  --- preflop ---
+  >> leading: bots (High Card) <<<
+  ref_bot_2             small blind     50
+  aggro_bot             big blind       100
+  equity_bot            fold          
+  mathematician         fold          
+  bots                  fold          
+  ref_bot_2             call            50
+  aggro_bot             check         
+
+  --- flop ---  [ Ks 2c As ]
+  >> leading: aggro_bot (Pair)
+  ref_bot_2             check         
+  aggro_bot             check         
+
+  --- turn ---  [ Ks 2c As Js ]
+  >> leading: ref_bot_2 (Flush)
+  ref_bot_2             check         
+  aggro_bot             check         
+
+  --- river ---  [ Ks 2c As Js 3s ]
+  >> leading: ref_bot_2 (Flush)
+  ref_bot_2             check         
+  aggro_bot             check         
+
+  >> SHOWDOWN
+     ref_bot_2             8s 9s     Flush
+     aggro_bot             4d 2d     Pair
+     ref_bot_2 wins 200 (main pot)
+
+  Stacks after hand:
+    bots                     8042  (+0) <<<
+    ref_bot_2                8300  (+100)
+    aggro_bot               14954  (-100)
+    equity_bot              19154  (+0)
+    mathematician            9550  (+0)
+
+============================================================
+HAND #27
+------------------------------------------------------------
+  [  CO]  bots                  cards: 4s Ks     stack: 8042 <<<
+  [   D]  ref_bot_2             cards: 9c 4c     stack: 8300
+  [  SB]  aggro_bot             cards: Ah Jd     stack: 14954
+  [  BB]  equity_bot            cards: Kd 8d     stack: 19154
+  [  MP]  mathematician         cards: 7d 7s     stack: 9550
+
+  --- preflop ---
+  >> leading: mathematician (Pair)
+  aggro_bot             small blind     50
+  equity_bot            big blind       100
+  mathematician         fold          
+  bots                  fold          
+  ref_bot_2             fold          
+  aggro_bot             raise           to 200
+  equity_bot            call            100
+
+  --- flop ---  [ 2c 6s 7h ]
+  >> leading: aggro_bot (High Card)
+  aggro_bot             raise           to 200
+  equity_bot            call            200
+
+  --- turn ---  [ 2c 6s 7h Qh ]
+  >> leading: aggro_bot (High Card)
+  aggro_bot             check         
+  equity_bot            check         
+
+  --- river ---  [ 2c 6s 7h Qh 8c ]
+  >> leading: equity_bot (Pair)
+  aggro_bot             check         
+  equity_bot            raise           to 400
+  aggro_bot             call            400
+
+  >> SHOWDOWN
+     aggro_bot             Ah Jd     High Card
+     equity_bot            Kd 8d     Pair
+     equity_bot wins 1600 (main pot)
+
+  Stacks after hand:
+    bots                     8042  (+0) <<<
+    ref_bot_2                8300  (+0)
+    aggro_bot               14154  (-800)
+    equity_bot              19954  (+800)
+    mathematician            9550  (+0)
+
+============================================================
+HAND #28
+------------------------------------------------------------
+  [  MP]  bots                  cards: 8h Kd     stack: 8042 <<<
+  [  CO]  ref_bot_2             cards: Ah Qc     stack: 8300
+  [   D]  aggro_bot             cards: 3d 3c     stack: 14154
+  [  SB]  equity_bot            cards: 3s 2d     stack: 19954
+  [  BB]  mathematician         cards: As 7c     stack: 9550
+
+  --- preflop ---
+  >> leading: aggro_bot (Pair)
+  equity_bot            small blind     50
+  mathematician         big blind       100
+  bots                  fold          
+  ref_bot_2             fold          
+  aggro_bot             fold          
+  equity_bot            fold          
+
+  >> UNCONTESTED
+     mathematician wins 150 (main pot)
+
+  (if played to river: [ Ac 7s 8d 6c 9s ])
+     mathematician         As 7c     Two Pair ** would win
+     ref_bot_2             Ah Qc     Pair
+     bots                  8h Kd     Pair <<<
+     aggro_bot             3d 3c     Pair
+     equity_bot            3s 2d     High Card
+
+  Stacks after hand:
+    bots                     8042  (+0) <<<
+    ref_bot_2                8300  (+0)
+    aggro_bot               14154  (+0)
+    equity_bot              19904  (-50)
+    mathematician            9600  (+50)
+
+============================================================
+HAND #29
+------------------------------------------------------------
+  [  BB]  bots                  cards: 4c Td     stack: 8042 <<<
+  [  MP]  ref_bot_2             cards: Kd Ac     stack: 8300
+  [  CO]  aggro_bot             cards: Ts 4d     stack: 14154
+  [   D]  equity_bot            cards: 9s Kc     stack: 19904
+  [  SB]  mathematician         cards: 7h Ah     stack: 9600
+
+  --- preflop ---
+  >> leading: ref_bot_2 (High Card)
+  mathematician         small blind     50
+  bots                  big blind       100
+  ref_bot_2             fold          
+  aggro_bot             fold          
+  equity_bot            fold          
+  mathematician         call            50
+  bots                  raise           to 200
+  mathematician         call            100
+
+  --- flop ---  [ Th 2h Jd ]
+  >> leading: bots (Pair) <<<
+  mathematician         check         
+  bots                  raise           to 220
+  mathematician         fold          
+
+  >> UNCONTESTED
+     bots wins 620 (main pot)
+
+  (if played to river: [ Th 2h Jd 9h 2s ])
+     mathematician         7h Ah     Flush ** would win
+     bots                  4c Td     Two Pair <<<
+     aggro_bot             Ts 4d     Two Pair
+     equity_bot            9s Kc     Two Pair
+     ref_bot_2             Kd Ac     Pair
+
+  Stacks after hand:
+    bots                     8242  (+200) <<<
+    ref_bot_2                8300  (+0)
+    aggro_bot               14154  (+0)
+    equity_bot              19904  (+0)
+    mathematician            9400  (-200)
+
+============================================================
+HAND #30
+------------------------------------------------------------
+  [  SB]  bots                  cards: 5h 9d     stack: 8242 <<<
+  [  BB]  ref_bot_2             cards: 3h 9s     stack: 8300
+  [  MP]  aggro_bot             cards: 7h Qh     stack: 14154
+  [  CO]  equity_bot            cards: Js Ah     stack: 19904
+  [   D]  mathematician         cards: Th 2c     stack: 9400
+
+  --- preflop ---
+  >> leading: equity_bot (High Card)
+  bots                  small blind     50
+  ref_bot_2             big blind       100
+  aggro_bot             fold          
+  equity_bot            call            100
+  mathematician         fold          
+  bots                  fold          
+  ref_bot_2             check         
+
+  --- flop ---  [ 6s Qc Qs ]
+  >> leading: equity_bot (Pair)
+  ref_bot_2             check         
+  equity_bot            raise           to 125
+  ref_bot_2             call            125
+
+  --- turn ---  [ 6s Qc Qs Jd ]
+  >> leading: equity_bot (Two Pair)
+  ref_bot_2             check         
+  equity_bot            raise           to 375
+  ref_bot_2             fold          
+
+  >> UNCONTESTED
+     equity_bot wins 875 (main pot)
+
+  (if played to river: [ 6s Qc Qs Jd As ])
+     aggro_bot             7h Qh     Trips ** would win
+     equity_bot            Js Ah     Two Pair
+     mathematician         Th 2c     Pair
+     bots                  5h 9d     Pair <<<
+     ref_bot_2             3h 9s     Pair
+
+  Stacks after hand:
+    bots                     8192  (-50) <<<
+    ref_bot_2                8075  (-225)
+    aggro_bot               14154  (+0)
+    equity_bot              20179  (+275)
+    mathematician            9400  (+0)
+
+============================================================
+HAND #31
+------------------------------------------------------------
+  [   D]  bots                  cards: 4s Ts     stack: 8192 <<<
+  [  SB]  ref_bot_2             cards: 9d 5h     stack: 8075
+  [  BB]  aggro_bot             cards: Kh 7h     stack: 14154
+  [  MP]  equity_bot            cards: 4c Kc     stack: 20179
+  [  CO]  mathematician         cards: 9s Ks     stack: 9400
+
+  --- preflop ---
+  >> leading: mathematician (High Card)
+  ref_bot_2             small blind     50
+  aggro_bot             big blind       100
+  equity_bot            fold          
+  mathematician         fold          
+  bots                  fold          
+  ref_bot_2             call            50
+  aggro_bot             check         
+
+  --- flop ---  [ 6s Jd 2s ]
+  >> leading: aggro_bot (High Card)
+  ref_bot_2             check         
+  aggro_bot             check         
+
+  --- turn ---  [ 6s Jd 2s As ]
+  >> leading: aggro_bot (High Card)
+  ref_bot_2             check         
+  aggro_bot             check         
+
+  --- river ---  [ 6s Jd 2s As 6c ]
+  >> leading: aggro_bot (Pair)
+  ref_bot_2             check         
+  aggro_bot             check         
+
+  >> SHOWDOWN
+     ref_bot_2             9d 5h     Pair
+     aggro_bot             Kh 7h     Pair
+     aggro_bot wins 200 (main pot)
+
+  Stacks after hand:
+    bots                     8192  (+0) <<<
+    ref_bot_2                7975  (-100)
+    aggro_bot               14254  (+100)
+    equity_bot              20179  (+0)
+    mathematician            9400  (+0)
+
+============================================================
+HAND #32
+------------------------------------------------------------
+  [  CO]  bots                  cards: Ad Tc     stack: 8192 <<<
+  [   D]  ref_bot_2             cards: 5d 2h     stack: 7975
+  [  SB]  aggro_bot             cards: 3c 9c     stack: 14254
+  [  BB]  equity_bot            cards: 3s Jd     stack: 20179
+  [  MP]  mathematician         cards: Qd 4d     stack: 9400
+
+  --- preflop ---
+  >> leading: bots (High Card) <<<
+  aggro_bot             small blind     50
+  equity_bot            big blind       100
+  mathematician         fold          
+  bots                  fold          
+  ref_bot_2             fold          
+  aggro_bot             call            50
+  equity_bot            check         
+
+  --- flop ---  [ 5c 6c Ks ]
+  >> leading: equity_bot (High Card)
+  aggro_bot             raise           to 110
+  equity_bot            call            110
+
+  --- turn ---  [ 5c 6c Ks Qs ]
+  >> leading: equity_bot (High Card)
+  aggro_bot             raise           to 231
+  equity_bot            call            231
+
+  --- river ---  [ 5c 6c Ks Qs 7s ]
+  >> leading: equity_bot (High Card)
+  aggro_bot             check         
+  equity_bot            check         
+
+  >> SHOWDOWN
+     aggro_bot             3c 9c     High Card
+     equity_bot            3s Jd     High Card
+     equity_bot wins 882 (main pot)
+
+  Stacks after hand:
+    bots                     8192  (+0) <<<
+    ref_bot_2                7975  (+0)
+    aggro_bot               13813  (-441)
+    equity_bot              20620  (+441)
+    mathematician            9400  (+0)
+
+============================================================
+HAND #33
+------------------------------------------------------------
+  [  MP]  bots                  cards: 8h 8d     stack: 8192 <<<
+  [  CO]  ref_bot_2             cards: 3h Ts     stack: 7975
+  [   D]  aggro_bot             cards: Tc Qd     stack: 13813
+  [  SB]  equity_bot            cards: 2s 2h     stack: 20620
+  [  BB]  mathematician         cards: Qh 8c     stack: 9400
+
+  --- preflop ---
+  >> leading: bots (Pair) <<<
+  equity_bot            small blind     50
+  mathematician         big blind       100
+  bots                  raise           to 300
+  ref_bot_2             fold          
+  aggro_bot             fold          
+  equity_bot            fold          
+  mathematician         fold          
+
+  >> UNCONTESTED
+     bots wins 450 (main pot)
+
+  (if played to river: [ 9d 7d 7c Ac Ks ])
+     bots                  8h 8d     Two Pair ** would win <<<
+     equity_bot            2s 2h     Two Pair
+     aggro_bot             Tc Qd     Pair
+     mathematician         Qh 8c     Pair
+     ref_bot_2             3h Ts     Pair
+
+  Stacks after hand:
+    bots                     8342  (+150) <<<
+    ref_bot_2                7975  (+0)
+    aggro_bot               13813  (+0)
+    equity_bot              20570  (-50)
+    mathematician            9300  (-100)
+
+============================================================
+HAND #34
+------------------------------------------------------------
+  [  BB]  bots                  cards: Jc 8h     stack: 8342 <<<
+  [  MP]  ref_bot_2             cards: 5c 3s     stack: 7975
+  [  CO]  aggro_bot             cards: 4d 9d     stack: 13813
+  [   D]  equity_bot            cards: 5s 8d     stack: 20570
+  [  SB]  mathematician         cards: As Js     stack: 9300
+
+  --- preflop ---
+  >> leading: mathematician (High Card)
+  mathematician         small blind     50
+  bots                  big blind       100
+  ref_bot_2             fold          
+  aggro_bot             fold          
+  equity_bot            fold          
+  mathematician         call            50
+  bots                  raise           to 200
+  mathematician         call            100
+
+  --- flop ---  [ 5h 7c Ac ]
+  >> leading: mathematician (Pair)
+  mathematician         check         
+  bots                  raise           to 180
+  mathematician         call            180
+
+  --- turn ---  [ 5h 7c Ac Ts ]
+  >> leading: mathematician (Pair)
+  mathematician         check         
+  bots                  check         
+
+  --- river ---  [ 5h 7c Ac Ts 5d ]
+  >> leading: mathematician (Two Pair)
+  mathematician         check         
+  bots                  check         
+
+  >> SHOWDOWN
+     bots                  Jc 8h     Pair
+     mathematician         As Js     Two Pair
+     mathematician wins 760 (main pot)
+
+  Stacks after hand:
+    bots                     7962  (-380) <<<
+    ref_bot_2                7975  (+0)
+    aggro_bot               13813  (+0)
+    equity_bot              20570  (+0)
+    mathematician            9680  (+380)
+
+============================================================
+HAND #35
+------------------------------------------------------------
+  [  SB]  bots                  cards: Kc Qd     stack: 7962 <<<
+  [  BB]  ref_bot_2             cards: 3c 6s     stack: 7975
+  [  MP]  aggro_bot             cards: 3d Jc     stack: 13813
+  [  CO]  equity_bot            cards: Qs Tc     stack: 20570
+  [   D]  mathematician         cards: Jd 9c     stack: 9680
+
+  --- preflop ---
+  >> leading: bots (High Card) <<<
+  bots                  small blind     50
+  ref_bot_2             big blind       100
+  aggro_bot             fold          
+  equity_bot            fold          
+  mathematician         fold          
+  bots                  raise           to 200
+  ref_bot_2             call            100
+
+  --- flop ---  [ 4h 7c 5c ]
+  >> leading: ref_bot_2 (Straight)
+  bots                  check         
+  ref_bot_2             check         
+
+  --- turn ---  [ 4h 7c 5c 2s ]
+  >> leading: ref_bot_2 (Straight)
+  bots                  check         
+  ref_bot_2             check         
+
+  --- river ---  [ 4h 7c 5c 2s 9s ]
+  >> leading: ref_bot_2 (Straight)
+  bots                  check         
+  ref_bot_2             check         
+
+  >> SHOWDOWN
+     bots                  Kc Qd     High Card
+     ref_bot_2             3c 6s     Straight
+     ref_bot_2 wins 400 (main pot)
+
+  Stacks after hand:
+    bots                     7762  (-200) <<<
+    ref_bot_2                8175  (+200)
+    aggro_bot               13813  (+0)
+    equity_bot              20570  (+0)
+    mathematician            9680  (+0)
+
+============================================================
+HAND #36
+------------------------------------------------------------
+  [   D]  bots                  cards: 8s 4c     stack: 7762 <<<
+  [  SB]  ref_bot_2             cards: Qc Ac     stack: 8175
+  [  BB]  aggro_bot             cards: Tc Qd     stack: 13813
+  [  MP]  equity_bot            cards: 2s Ah     stack: 20570
+  [  CO]  mathematician         cards: 4h Td     stack: 9680
+
+  --- preflop ---
+  >> leading: ref_bot_2 (High Card)
+  ref_bot_2             small blind     50
+  aggro_bot             big blind       100
+  equity_bot            fold          
+  mathematician         fold          
+  bots                  fold          
+  ref_bot_2             call            50
+  aggro_bot             raise           to 200
+  ref_bot_2             call            100
+
+  --- flop ---  [ 6c 2d Kc ]
+  >> leading: ref_bot_2 (High Card)
+  ref_bot_2             check         
+  aggro_bot             raise           to 200
+  ref_bot_2             call            200
+
+  --- turn ---  [ 6c 2d Kc 7h ]
+  >> leading: ref_bot_2 (High Card)
+  ref_bot_2             check         
+  aggro_bot             check         
+
+  --- river ---  [ 6c 2d Kc 7h 8h ]
+  >> leading: ref_bot_2 (High Card)
+  ref_bot_2             check         
+  aggro_bot             check         
+
+  >> SHOWDOWN
+     ref_bot_2             Qc Ac     High Card
+     aggro_bot             Tc Qd     High Card
+     ref_bot_2 wins 800 (main pot)
+
+  Stacks after hand:
+    bots                     7762  (+0) <<<
+    ref_bot_2                8575  (+400)
+    aggro_bot               13413  (-400)
+    equity_bot              20570  (+0)
+    mathematician            9680  (+0)
+
+============================================================
+HAND #37
+------------------------------------------------------------
+  [  CO]  bots                  cards: 5c Ks     stack: 7762 <<<
+  [   D]  ref_bot_2             cards: Ac 7s     stack: 8575
+  [  SB]  aggro_bot             cards: 5d 4h     stack: 13413
+  [  BB]  equity_bot            cards: 4s 2h     stack: 20570
+  [  MP]  mathematician         cards: 7d 2s     stack: 9680
+
+  --- preflop ---
+  >> leading: ref_bot_2 (High Card)
+  aggro_bot             small blind     50
+  equity_bot            big blind       100
+  mathematician         fold          
+  bots                  fold          
+  ref_bot_2             fold          
+  aggro_bot             call            50
+  equity_bot            check         
+
+  --- flop ---  [ Kh 3c Tc ]
+  >> leading: aggro_bot (High Card)
+  aggro_bot             check         
+  equity_bot            check         
+
+  --- turn ---  [ Kh 3c Tc Th ]
+  >> leading: aggro_bot (Pair)
+  aggro_bot             check         
+  equity_bot            check         
+
+  --- river ---  [ Kh 3c Tc Th 9h ]
+  >> leading: aggro_bot (Pair)
+  aggro_bot             check         
+  equity_bot            check         
+
+  >> SHOWDOWN
+     aggro_bot             5d 4h     Pair
+     equity_bot            4s 2h     Pair
+     aggro_bot wins 200 (main pot)
+
+  Stacks after hand:
+    bots                     7762  (+0) <<<
+    ref_bot_2                8575  (+0)
+    aggro_bot               13513  (+100)
+    equity_bot              20470  (-100)
+    mathematician            9680  (+0)
+
+============================================================
+HAND #38
+------------------------------------------------------------
+  [  MP]  bots                  cards: 8h 6s     stack: 7762 <<<
+  [  CO]  ref_bot_2             cards: 7h 3h     stack: 8575
+  [   D]  aggro_bot             cards: 9s 6h     stack: 13513
+  [  SB]  equity_bot            cards: 6c Kd     stack: 20470
+  [  BB]  mathematician         cards: Td 2h     stack: 9680
+
+  --- preflop ---
+  >> leading: equity_bot (High Card)
+  equity_bot            small blind     50
+  mathematician         big blind       100
+  bots                  fold          
+  ref_bot_2             fold          
+  aggro_bot             fold          
+  equity_bot            fold          
+
+  >> UNCONTESTED
+     mathematician wins 150 (main pot)
+
+  (if played to river: [ 2d 3c 2s 3d 6d ])
+     ref_bot_2             7h 3h     Full House ** would win
+     mathematician         Td 2h     Full House
+     equity_bot            6c Kd     Two Pair
+     aggro_bot             9s 6h     Two Pair
+     bots                  8h 6s     Two Pair <<<
+
+  Stacks after hand:
+    bots                     7762  (+0) <<<
+    ref_bot_2                8575  (+0)
+    aggro_bot               13513  (+0)
+    equity_bot              20420  (-50)
+    mathematician            9730  (+50)
+
+============================================================
+HAND #39
+------------------------------------------------------------
+  [  BB]  bots                  cards: 5d 5s     stack: 7762 <<<
+  [  MP]  ref_bot_2             cards: 5h As     stack: 8575
+  [  CO]  aggro_bot             cards: 3h 4h     stack: 13513
+  [   D]  equity_bot            cards: Ah 7c     stack: 20420
+  [  SB]  mathematician         cards: 2d 3d     stack: 9730
+
+  --- preflop ---
+  >> leading: bots (Pair) <<<
+  mathematician         small blind     50
+  bots                  big blind       100
+  ref_bot_2             fold          
+  aggro_bot             fold          
+  equity_bot            fold          
+  mathematician         call            50
+  bots                  raise           to 200
+  mathematician         call            100
+
+  --- flop ---  [ Ts 4c Qc ]
+  >> leading: bots (Pair) <<<
+  mathematician         check         
+  bots                  check         
+
+  --- turn ---  [ Ts 4c Qc 4s ]
+  >> leading: bots (Two Pair) <<<
+  mathematician         check         
+  bots                  raise           to 220
+  mathematician         fold          
+
+  >> UNCONTESTED
+     bots wins 620 (main pot)
+
+  (if played to river: [ Ts 4c Qc 4s 9c ])
+     aggro_bot             3h 4h     Trips ** would win
+     bots                  5d 5s     Two Pair <<<
+     ref_bot_2             5h As     Pair
+     equity_bot            Ah 7c     Pair
+     mathematician         2d 3d     Pair
+
+  Stacks after hand:
+    bots                     7962  (+200) <<<
+    ref_bot_2                8575  (+0)
+    aggro_bot               13513  (+0)
+    equity_bot              20420  (+0)
+    mathematician            9530  (-200)
+
+============================================================
+HAND #40
+------------------------------------------------------------
+  [  SB]  bots                  cards: 2c Qc     stack: 7962 <<<
+  [  BB]  ref_bot_2             cards: Ks 9h     stack: 8575
+  [  MP]  aggro_bot             cards: 7s 9d     stack: 13513
+  [  CO]  equity_bot            cards: Th 6h     stack: 20420
+  [   D]  mathematician         cards: Td 5d     stack: 9530
+
+  --- preflop ---
+  >> leading: ref_bot_2 (High Card)
+  bots                  small blind     50
+  ref_bot_2             big blind       100
+  aggro_bot             fold          
+  equity_bot            fold          
+  mathematician         fold          
+  bots                  raise           to 200
+  ref_bot_2             call            100
+
+  --- flop ---  [ 8h 6c 8c ]
+  >> leading: ref_bot_2 (Pair)
+  bots                  raise           to 160
+  ref_bot_2             call            160
+
+  --- turn ---  [ 8h 6c 8c Kh ]
+  >> leading: ref_bot_2 (Two Pair)
+  bots                  check         
+  ref_bot_2             check         
+
+  --- river ---  [ 8h 6c 8c Kh 2h ]
+  >> leading: ref_bot_2 (Two Pair)
+  bots                  raise           to 396
+  ref_bot_2             fold          
+
+  >> UNCONTESTED
+     bots wins 1116 (main pot)
+
+  (if played to river: [ 8h 6c 8c Kh 2h ])
+     equity_bot            Th 6h     Flush ** would win
+     ref_bot_2             Ks 9h     Two Pair
+     bots                  2c Qc     Two Pair <<<
+     mathematician         Td 5d     Pair
+     aggro_bot             7s 9d     Pair
+
+  Stacks after hand:
+    bots                     8322  (+360) <<<
+    ref_bot_2                8215  (-360)
+    aggro_bot               13513  (+0)
+    equity_bot              20420  (+0)
+    mathematician            9530  (+0)
+
+============================================================
+HAND #41
+------------------------------------------------------------
+  [   D]  bots                  cards: 2c Jd     stack: 8322 <<<
+  [  SB]  ref_bot_2             cards: Ks 5s     stack: 8215
+  [  BB]  aggro_bot             cards: Js Ad     stack: 13513
+  [  MP]  equity_bot            cards: 4c 3h     stack: 20420
+  [  CO]  mathematician         cards: 6s 6c     stack: 9530
+
+  --- preflop ---
+  >> leading: mathematician (Pair)
+  ref_bot_2             small blind     50
+  aggro_bot             big blind       100
+  equity_bot            fold          
+  mathematician         fold          
+  bots                  fold          
+  ref_bot_2             call            50
+  aggro_bot             raise           to 200
+  ref_bot_2             call            100
+
+  --- flop ---  [ 6d 3s 5d ]
+  >> leading: ref_bot_2 (Pair)
+  ref_bot_2             check         
+  aggro_bot             raise           to 200
+  ref_bot_2             call            200
+
+  --- turn ---  [ 6d 3s 5d Tc ]
+  >> leading: ref_bot_2 (Pair)
+  ref_bot_2             check         
+  aggro_bot             check         
+
+  --- river ---  [ 6d 3s 5d Tc 8d ]
+  >> leading: ref_bot_2 (Pair)
+  ref_bot_2             check         
+  aggro_bot             check         
+
+  >> SHOWDOWN
+     ref_bot_2             Ks 5s     Pair
+     aggro_bot             Js Ad     High Card
+     ref_bot_2 wins 800 (main pot)
+
+  Stacks after hand:
+    bots                     8322  (+0) <<<
+    ref_bot_2                8615  (+400)
+    aggro_bot               13113  (-400)
+    equity_bot              20420  (+0)
+    mathematician            9530  (+0)
+
+============================================================
+HAND #42
+------------------------------------------------------------
+  [  CO]  bots                  cards: 6s Ad     stack: 8322 <<<
+  [   D]  ref_bot_2             cards: Ac 3d     stack: 8615
+  [  SB]  aggro_bot             cards: 9c Ah     stack: 13113
+  [  BB]  equity_bot            cards: 8d 8c     stack: 20420
+  [  MP]  mathematician         cards: Qd 3c     stack: 9530
+
+  --- preflop ---
+  >> leading: equity_bot (Pair)
+  aggro_bot             small blind     50
+  equity_bot            big blind       100
+  mathematician         fold          
+  bots                  fold          
+  ref_bot_2             fold          
+  aggro_bot             call            50
+  equity_bot            check         
+
+  --- flop ---  [ Tc 6c 2c ]
+  >> leading: equity_bot (Pair)
+  aggro_bot             raise           to 110
+  equity_bot            call            110
+
+  --- turn ---  [ Tc 6c 2c Jc ]
+  >> leading: aggro_bot (Flush)
+  aggro_bot             raise           to 315
+  equity_bot            raise           to 630
+  aggro_bot             raise           to 1722
+  equity_bot            raise           to 2814
+  aggro_bot             raise           to 6778
+  equity_bot            raise           to 10742
+  aggro_bot             ALL IN        
+
+  --- river ---  [ Tc 6c 2c Jc 2h ]
+  >> leading: aggro_bot (Flush)
+  equity_bot            ALL IN        
+
+  >> SHOWDOWN
+     aggro_bot             9c Ah     Flush
+     equity_bot            8d 8c     Flush
+     aggro_bot wins 26226 (main pot)
+     equity_bot wins 7307 (side pot)
+
+  Stacks after hand:
+    bots                     8322  (+0) <<<
+    ref_bot_2                8615  (+0)
+    aggro_bot               26226  (+13113)
+    equity_bot               7307  (-13113)
+    mathematician            9530  (+0)
+
+============================================================
+HAND #43
+------------------------------------------------------------
+  [  MP]  bots                  cards: 4d Td     stack: 8322 <<<
+  [  CO]  ref_bot_2             cards: 3h Ah     stack: 8615
+  [   D]  aggro_bot             cards: Kh 5d     stack: 26226
+  [  SB]  equity_bot            cards: Qh 8s     stack: 7307
+  [  BB]  mathematician         cards: Qc 4c     stack: 9530
+
+  --- preflop ---
+  >> leading: ref_bot_2 (High Card)
+  equity_bot            small blind     50
+  mathematician         big blind       100
+  bots                  fold          
+  ref_bot_2             fold          
+  aggro_bot             fold          
+  equity_bot            fold          
+
+  >> UNCONTESTED
+     mathematician wins 150 (main pot)
+
+  (if played to river: [ Kc 9c 7d 7h 8h ])
+     aggro_bot             Kh 5d     Two Pair ** would win
+     equity_bot            Qh 8s     Two Pair
+     ref_bot_2             3h Ah     Pair
+     mathematician         Qc 4c     Pair
+     bots                  4d Td     Pair <<<
+
+  Stacks after hand:
+    bots                     8322  (+0) <<<
+    ref_bot_2                8615  (+0)
+    aggro_bot               26226  (+0)
+    equity_bot               7257  (-50)
+    mathematician            9580  (+50)
+
+============================================================
+HAND #44
+------------------------------------------------------------
+  [  BB]  bots                  cards: 4c 4s     stack: 8322 <<<
+  [  MP]  ref_bot_2             cards: 3c Th     stack: 8615
+  [  CO]  aggro_bot             cards: 9s Jc     stack: 26226
+  [   D]  equity_bot            cards: 9d Kh     stack: 7257
+  [  SB]  mathematician         cards: 2h 6d     stack: 9580
+
+  --- preflop ---
+  >> leading: bots (Pair) <<<
+  mathematician         small blind     50
+  bots                  big blind       100
+  ref_bot_2             fold          
+  aggro_bot             fold          
+  equity_bot            fold          
+  mathematician         call            50
+  bots                  raise           to 200
+  mathematician         call            100
+
+  --- flop ---  [ 8h 9c Qd ]
+  >> leading: bots (Pair) <<<
+  mathematician         check         
+  bots                  check         
+
+  --- turn ---  [ 8h 9c Qd 8d ]
+  >> leading: bots (Two Pair) <<<
+  mathematician         check         
+  bots                  raise           to 220
+  mathematician         fold          
+
+  >> UNCONTESTED
+     bots wins 620 (main pot)
+
+  (if played to river: [ 8h 9c Qd 8d Ks ])
+     equity_bot            9d Kh     Two Pair ** would win
+     aggro_bot             9s Jc     Two Pair
+     bots                  4c 4s     Two Pair <<<
+     ref_bot_2             3c Th     Pair
+     mathematician         2h 6d     Pair
+
+  Stacks after hand:
+    bots                     8522  (+200) <<<
+    ref_bot_2                8615  (+0)
+    aggro_bot               26226  (+0)
+    equity_bot               7257  (+0)
+    mathematician            9380  (-200)
+
+============================================================
+HAND #45
+------------------------------------------------------------
+  [  SB]  bots                  cards: 2h 6s     stack: 8522 <<<
+  [  BB]  ref_bot_2             cards: 5h Jd     stack: 8615
+  [  MP]  aggro_bot             cards: Tc Kh     stack: 26226
+  [  CO]  equity_bot            cards: 3h 6h     stack: 7257
+  [   D]  mathematician         cards: 6d 7h     stack: 9380
+
+  --- preflop ---
+  >> leading: aggro_bot (High Card)
+  bots                  small blind     50
+  ref_bot_2             big blind       100
+  aggro_bot             fold          
+  equity_bot            fold          
+  mathematician         fold          
+  bots                  raise           to 200
+  ref_bot_2             call            100
+
+  --- flop ---  [ 7s Qh 8d ]
+  >> leading: ref_bot_2 (High Card)
+  bots                  raise           to 180
+  ref_bot_2             call            180
+
+  --- turn ---  [ 7s Qh 8d 9d ]
+  >> leading: ref_bot_2 (High Card)
+  bots                  check         
+  ref_bot_2             check         
+
+  --- river ---  [ 7s Qh 8d 9d 3d ]
+  >> leading: ref_bot_2 (High Card)
+  bots                  check         
+  ref_bot_2             check         
+
+  >> SHOWDOWN
+     bots                  2h 6s     High Card
+     ref_bot_2             5h Jd     High Card
+     ref_bot_2 wins 760 (main pot)
+
+  Stacks after hand:
+    bots                     8142  (-380) <<<
+    ref_bot_2                8995  (+380)
+    aggro_bot               26226  (+0)
+    equity_bot               7257  (+0)
+    mathematician            9380  (+0)
+
+============================================================
+HAND #46
+------------------------------------------------------------
+  [   D]  bots                  cards: 9c 5c     stack: 8142 <<<
+  [  SB]  ref_bot_2             cards: 6c 5h     stack: 8995
+  [  BB]  aggro_bot             cards: 2h Qh     stack: 26226
+  [  MP]  equity_bot            cards: Jc 4c     stack: 7257
+  [  CO]  mathematician         cards: 7h As     stack: 9380
+
+  --- preflop ---
+  >> leading: mathematician (High Card)
+  ref_bot_2             small blind     50
+  aggro_bot             big blind       100
+  equity_bot            fold          
+  mathematician         fold          
+  bots                  fold          
+  ref_bot_2             call            50
+  aggro_bot             check         
+
+  --- flop ---  [ Ad Ac Qs ]
+  >> leading: aggro_bot (Two Pair)
+  ref_bot_2             check         
+  aggro_bot             raise           to 110
+  ref_bot_2             fold          
+
+  >> UNCONTESTED
+     aggro_bot wins 310 (main pot)
+
+  (if played to river: [ Ad Ac Qs 3c Qd ])
+     mathematician         7h As     Full House ** would win
+     aggro_bot             2h Qh     Full House
+     equity_bot            Jc 4c     Two Pair
+     bots                  9c 5c     Two Pair <<<
+     ref_bot_2             6c 5h     Two Pair
+
+  Stacks after hand:
+    bots                     8142  (+0) <<<
+    ref_bot_2                8895  (-100)
+    aggro_bot               26326  (+100)
+    equity_bot               7257  (+0)
+    mathematician            9380  (+0)
+
+============================================================
+HAND #47
+------------------------------------------------------------
+  [  CO]  bots                  cards: 5d 8s     stack: 8142 <<<
+  [   D]  ref_bot_2             cards: 8h 5s     stack: 8895
+  [  SB]  aggro_bot             cards: 6c Qd     stack: 26326
+  [  BB]  equity_bot            cards: Kh Th     stack: 7257
+  [  MP]  mathematician         cards: 9c Ad     stack: 9380
+
+  --- preflop ---
+  >> leading: mathematician (High Card)
+  aggro_bot             small blind     50
+  equity_bot            big blind       100
+  mathematician         fold          
+  bots                  fold          
+  ref_bot_2             fold          
+  aggro_bot             call            50
+  equity_bot            check         
+
+  --- flop ---  [ Qs 2s Ac ]
+  >> leading: aggro_bot (Pair)
+  aggro_bot             raise           to 110
+  equity_bot            call            110
+
+  --- turn ---  [ Qs 2s Ac Jd ]
+  >> leading: equity_bot (Straight)
+  aggro_bot             raise           to 231
+  equity_bot            raise           to 488
+  aggro_bot             call            257
+
+  --- river ---  [ Qs 2s Ac Jd 3s ]
+  >> leading: equity_bot (Straight)
+  aggro_bot             raise           to 767
+  equity_bot            raise           to 1622
+  aggro_bot             call            855
+
+  >> SHOWDOWN
+     aggro_bot             6c Qd     Pair
+     equity_bot            Kh Th     Straight
+     equity_bot wins 4640 (main pot)
+
+  Stacks after hand:
+    bots                     8142  (+0) <<<
+    ref_bot_2                8895  (+0)
+    aggro_bot               24006  (-2320)
+    equity_bot               9577  (+2320)
+    mathematician            9380  (+0)
+
+============================================================
+HAND #48
+------------------------------------------------------------
+  [  MP]  bots                  cards: Ad Js     stack: 8142 <<<
+  [  CO]  ref_bot_2             cards: 9c Jc     stack: 8895
+  [   D]  aggro_bot             cards: 5c Kh     stack: 24006
+  [  SB]  equity_bot            cards: 7c 7d     stack: 9577
+  [  BB]  mathematician         cards: 6h 2d     stack: 9380
+
+  --- preflop ---
+  >> leading: equity_bot (Pair)
+  equity_bot            small blind     50
+  mathematician         big blind       100
+  bots                  fold          
+  ref_bot_2             fold          
+  aggro_bot             fold          
+  equity_bot            call            50
+  mathematician         check         
+
+  --- flop ---  [ Th 4s 8h ]
+  >> leading: equity_bot (Pair)
+  equity_bot            raise           to 100
+  mathematician         call            100
+
+  --- turn ---  [ Th 4s 8h Ks ]
+  >> leading: equity_bot (Pair)
+  equity_bot            check         
+  mathematician         check         
+
+  --- river ---  [ Th 4s 8h Ks 3d ]
+  >> leading: equity_bot (Pair)
+  equity_bot            check         
+  mathematician         check         
+
+  >> SHOWDOWN
+     equity_bot            7c 7d     Pair
+     mathematician         6h 2d     High Card
+     equity_bot wins 400 (main pot)
+
+  Stacks after hand:
+    bots                     8142  (+0) <<<
+    ref_bot_2                8895  (+0)
+    aggro_bot               24006  (+0)
+    equity_bot               9777  (+200)
+    mathematician            9180  (-200)
+
+============================================================
+HAND #49
+------------------------------------------------------------
+  [  BB]  bots                  cards: 5s 8c     stack: 8142 <<<
+  [  MP]  ref_bot_2             cards: 4d 9c     stack: 8895
+  [  CO]  aggro_bot             cards: Qc 9h     stack: 24006
+  [   D]  equity_bot            cards: 9s 7s     stack: 9777
+  [  SB]  mathematician         cards: Th 4s     stack: 9180
+
+  --- preflop ---
+  >> leading: aggro_bot (High Card)
+  mathematician         small blind     50
+  bots                  big blind       100
+  ref_bot_2             fold          
+  aggro_bot             fold          
+  equity_bot            call            100
+  mathematician         call            50
+  bots                  check         
+
+  --- flop ---  [ 3h Td Ac ]
+  >> leading: mathematician (Pair)
+  mathematician         check         
+  bots                  check         
+  equity_bot            check         
+
+  --- turn ---  [ 3h Td Ac 2c ]
+  >> leading: mathematician (Pair)
+  mathematician         check         
+  bots                  check         
+  equity_bot            check         
+
+  --- river ---  [ 3h Td Ac 2c 5c ]
+  >> leading: mathematician (Straight)
+  mathematician         check         
+  bots                  check         
+  equity_bot            check         
+
+  >> SHOWDOWN
+     bots                  5s 8c     Pair
+     equity_bot            9s 7s     High Card
+     mathematician         Th 4s     Straight
+     mathematician wins 300 (main pot)
+
+  Stacks after hand:
+    bots                     8042  (-100) <<<
+    ref_bot_2                8895  (+0)
+    aggro_bot               24006  (+0)
+    equity_bot               9677  (-100)
+    mathematician            9380  (+200)
+
+============================================================
+HAND #50
+------------------------------------------------------------
+  [  SB]  bots                  cards: Ah 6c     stack: 8042 <<<
+  [  BB]  ref_bot_2             cards: Th Qh     stack: 8895
+  [  MP]  aggro_bot             cards: Jc 5d     stack: 24006
+  [  CO]  equity_bot            cards: 5c 9s     stack: 9677
+  [   D]  mathematician         cards: 8s 3d     stack: 9380
+
+  --- preflop ---
+  >> leading: bots (High Card) <<<
+  bots                  small blind     50
+  ref_bot_2             big blind       100
+  aggro_bot             fold          
+  equity_bot            fold          
+  mathematician         fold          
+  bots                  raise           to 200
+  ref_bot_2             call            100
+
+  --- flop ---  [ Jd Qs 3h ]
+  >> leading: ref_bot_2 (Pair)
+  bots                  raise           to 180
+  ref_bot_2             call            180
+
+  --- turn ---  [ Jd Qs 3h 3c ]
+  >> leading: ref_bot_2 (Two Pair)
+  bots                  check         
+  ref_bot_2             check         
+
+  --- river ---  [ Jd Qs 3h 3c Ts ]
+  >> leading: ref_bot_2 (Two Pair)
+  bots                  check         
+  ref_bot_2             check         
+
+  >> SHOWDOWN
+     bots                  Ah 6c     Pair
+     ref_bot_2             Th Qh     Two Pair
+     ref_bot_2 wins 760 (main pot)
+
+  Stacks after hand:
+    bots                     7662  (-380) <<<
+    ref_bot_2                9275  (+380)
+    aggro_bot               24006  (+0)
+    equity_bot               9677  (+0)
+    mathematician            9380  (+0)
+
+============================================================
+FINAL RESULTS
+============================================================
+  bots                     7662  (-2338) <<<
+  ref_bot_2                9275  (-725)
+  aggressor                   0  (-10000)
+  aggro_bot               24006  (+14006)
+  equity_bot               9677  (-323)
+  mathematician            9380  (-620)
